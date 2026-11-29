@@ -10,21 +10,21 @@
     "name": "Found You",
     "repo": "FoundYou",
     "url": "https://foundyou.morgunov.tech/en/",
-    "what": "Before you post a photo, see what it gives away: the place, the time, your phone and the people in it. The app makes a clean copy, and the file never leaves your device.",
+    "what": "A photo check before you post: what a picture gives away — the place, the time, your phone and the people in it. The app makes a clean copy, and the file never leaves your device.",
     "for": "Anyone who shares photos online"
   },
   {
     "name": "Fingerprint",
     "repo": "Fingerprint",
     "url": "https://fprint.morgunov.tech/en/",
-    "what": "What gets learned about you while a website opens: six steps from switching on your laptop to a loaded page, on your real data and in plain words — and what to do at each step.",
+    "what": "A browser privacy check: what gets learned about you while a website opens — six steps from switching on your laptop to a loaded page, on your real data and in plain words, and what to do at each step.",
     "for": "Non-technical people who want to see who learns what about them online"
   },
   {
     "name": "Social Tracker Bot",
     "repo": "social-tracker-bot",
     "url": "https://github.com/morgunovtech/social-tracker-bot",
-    "what": "Your followers on Telegram, YouTube, Instagram and LinkedIn in one weekly report. The bot warns you at once if someone tries to take over an account or a comment appears that can get your group blocked. It stays quiet while all is well.",
+    "what": "Social media stats for creators: your followers on Telegram, YouTube, Instagram and LinkedIn in one weekly report. The bot warns you at once if someone tries to take over an account or a comment appears that can get your group blocked.",
     "for": "Creators and professionals growing an audience"
   },
   {
