@@ -21,7 +21,7 @@
     "for": "Non-technical people who want to see who learns what about them online"
   },
   {
-    "name": "Social Tracker Bot",
+    "name": "SocialTracker",
     "repo": "social-tracker-bot",
     "url": "https://github.com/morgunovtech/social-tracker-bot",
     "what": "A free, open-source Telegram bot for people who want to run their social media without getting stuck in it: it tracks your audience on Telegram, YouTube, Instagram and LinkedIn, spots signs of a hijack, checks comments and shows how people and AI find you. Quiet while all is well.",

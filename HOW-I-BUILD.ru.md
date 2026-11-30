@@ -51,7 +51,7 @@
 
 ## Что уходит с сервера и что остаётся после удаления
 
-- В README каждого бота — таблица получателей данных: куда, что, когда, как выключить. Внутренние адреса не уходят никуда ([TofsDevOps](https://github.com/morgunovtech/Tofs_DevOps_bot/blob/main/README.ru.md#что-уходит-с-вашего-сервера), [Social Tracker](https://github.com/morgunovtech/social-tracker-bot/blob/main/README.ru.md#приватность)).
+- В README каждого бота — таблица получателей данных: куда, что, когда, как выключить. Внутренние адреса не уходят никуда ([TofsDevOps](https://github.com/morgunovtech/Tofs_DevOps_bot/blob/main/README.ru.md#что-уходит-с-вашего-сервера), [SocialTracker](https://github.com/morgunovtech/social-tracker-bot/blob/main/README.ru.md#приватность)).
 - Таблица «что проект создаёт снаружи» — боты, ключи, тома, DNS — и как удалить каждое. Без неё проект не удалить целиком.
 - У всего, что называет человека, есть срок хранения: подписки и отписки — 90 дней, вердикты по комментариям — 30 ([1.4.0](https://github.com/morgunovtech/social-tracker-bot/pull/50)).
 

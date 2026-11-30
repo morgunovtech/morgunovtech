@@ -51,7 +51,7 @@ The products are for myself so far: I close my own tasks and my own risks. They 
 
 ## What leaves the server and what is left after deletion
 
-- Each bot's README has a table of data recipients: where, what, when, how to switch it off. Internal addresses go nowhere ([TofsDevOps](https://github.com/morgunovtech/Tofs_DevOps_bot/blob/main/README.md#what-leaves-your-server), [Social Tracker](https://github.com/morgunovtech/social-tracker-bot/blob/main/README.md#privacy)).
+- Each bot's README has a table of data recipients: where, what, when, how to switch it off. Internal addresses go nowhere ([TofsDevOps](https://github.com/morgunovtech/Tofs_DevOps_bot/blob/main/README.md#what-leaves-your-server), [SocialTracker](https://github.com/morgunovtech/social-tracker-bot/blob/main/README.md#privacy)).
 - A table of what the project creates outside the repository — bots, keys, volumes, DNS — and how to remove each. Without it a project cannot be deleted completely.
 - Everything that names a person has a retention period: joins and leaves 90 days, comment verdicts 30 ([1.4.0](https://github.com/morgunovtech/social-tracker-bot/pull/50)).
 
