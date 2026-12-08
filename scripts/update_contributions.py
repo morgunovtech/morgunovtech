@@ -106,6 +106,9 @@ class Log:
         if key not in self.repos:
             self.repos[key] = gh(f"repos/{key}", self.token)
         r = self.repos[key]
+        if r["private"]:
+            # A local run's token can read private repos; their names never reach the log.
+            raise Dead(f"{key}: private repository")
         return f"[{r['full_name']}]({r['html_url']}) ★{stars(r['stargazers_count'])}"
 
     def mine(self, login: str, url: str):
@@ -127,8 +130,18 @@ class Log:
         elif p["state"] == "closed":
             status, accepted = "Closed without merge", False
         else:
-            reviews = gh(f"repos/{owner}/{name}/pulls/{num}/reviews?per_page=100", self.token)
-            ok = sorted({r["user"]["login"] for r in reviews if r["state"] == "APPROVED" and r["user"]})
+            # Each reviewer's latest decision counts: an approval later withdrawn is not one.
+            latest: dict[str, str] = {}
+            page = 1
+            while True:
+                reviews = gh(f"repos/{owner}/{name}/pulls/{num}/reviews?per_page=100&page={page}", self.token)
+                for r in reviews:
+                    if r["user"] and r["state"] in ("APPROVED", "CHANGES_REQUESTED", "DISMISSED"):
+                        latest[r["user"]["login"]] = r["state"]
+                if len(reviews) < 100:
+                    break
+                page += 1
+            ok = sorted(u for u, st in latest.items() if st == "APPROVED")
             status = "Approved by " + ", ".join(f"[{u}](https://github.com/{u})" for u in ok) + ", awaiting merge" if ok else "Open, in review"
             accepted = False
         return dict(date=day(p["created_at"]), project=self.repo(owner, name), what=p["title"],
@@ -151,6 +164,8 @@ class Log:
     def comment(self, owner, name, num, cid, url):
         c = gh(f"repos/{owner}/{name}/issues/comments/{cid}", self.token)
         self.mine(c["user"]["login"], url)
+        if not c["issue_url"].lower().endswith(f"/repos/{owner}/{name}/issues/{num}".lower()):
+            raise Dead(f"{url}: the comment belongs to {c['issue_url']}, not #{num}")
         parent = gh(f"repos/{owner}/{name}/issues/{num}", self.token)
         where = "PR" if parent.get("pull_request") else "Issue"
         return dict(date=day(c["created_at"]), project=self.repo(owner, name),
