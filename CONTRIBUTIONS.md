@@ -2,7 +2,7 @@
 
 A log of work done for other people's open projects: code and data sent upstream, documentation, bug reports, guides and public infrastructure. It is a record, not a portfolio: a row is here because a link in it lets anyone check it, and its status says how the project took it.
 
-**26** contributions to **15** projects since 2026‑12‑06 · **1** accepted upstream (merged, or a published advisory).
+**26** contributions to **15** projects since 2026‑12‑06 · **2** accepted upstream (merged, or a published advisory).
 
 How this list is kept:
 
@@ -25,7 +25,7 @@ Changes to other projects' code and device or holiday databases.
 | 2026‑12‑07 | [IceWhaleTech/Mod-Store](https://github.com/IceWhaleTech/Mod-Store) ★9 | feat: add zima-nut (UPS power-loss protection) to the module index | Open, in review | [PR #21](https://github.com/IceWhaleTech/Mod-Store/pull/21) |
 | 2026‑12‑07 | [nager/Nager.Date](https://github.com/nager/Nager.Date) ★1.4k | Uzbekistan - Add holiday provider | Open, in review | [PR #1233](https://github.com/nager/Nager.Date/pull/1233) |
 | 2026‑12‑06 | [networkupstools/nut-ddl](https://github.com/networkupstools/nut-ddl) ★7 | Add Hikvision DS-UPS2000 (nutdrv_qx, megatec, USB 0665:5161) | Merged by [jimklimov](https://github.com/jimklimov), 2026‑12‑06 | [PR #73](https://github.com/networkupstools/nut-ddl/pull/73) · [commit e459218](https://github.com/networkupstools/nut-ddl/commit/e459218f3274c6e91f06e50027b67f98dd205f87) |
-| 2026‑12‑06 | [networkupstools/nut](https://github.com/networkupstools/nut) ★4.5k | data/driver.list.in: add Hikvision DS-UPS2000 (nutdrv_qx, USB 0665:5161) | Approved by [jimklimov](https://github.com/jimklimov), awaiting merge | [PR #3918](https://github.com/networkupstools/nut/pull/3918) |
+| 2026‑12‑06 | [networkupstools/nut](https://github.com/networkupstools/nut) ★4.5k | data/driver.list.in: add Hikvision DS-UPS2000 (nutdrv_qx, USB 0665:5161) | Merged by [jimklimov](https://github.com/jimklimov), 2026‑12‑08 | [PR #3918](https://github.com/networkupstools/nut/pull/3918) · [commit b40b1cb](https://github.com/networkupstools/nut/commit/b40b1cbac29738835de046204464762c01ad650d) |
 
 ## Documentation
 
