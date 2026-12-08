@@ -51,14 +51,18 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # A rebuild that fails still lets the other file commit, but the
+          # run ends red, as the first build's failure does.
+          failed=0
           for attempt in 1 2 3; do
-            git diff --quiet README.md CONTRIBUTIONS.md && exit 0
+            git diff --quiet README.md CONTRIBUTIONS.md && exit "$failed"
             git commit -qam "Update projects table and contributions"
-            git push && exit 0
+            git push && exit "$failed"
             echo "main moved, rebuilding on it (attempt $attempt)"
             git fetch -q origin main
             git reset -q --hard origin/main
-            python scripts/update_readme.py || true
-            python scripts/update_contributions.py || true
+            failed=0
+            python scripts/update_readme.py || failed=1
+            python scripts/update_contributions.py || failed=1
           done
           exit 1
