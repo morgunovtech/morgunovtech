@@ -1,0 +1,47 @@
+{
+  "_readme": "Source of CONTRIBUTIONS.md. Pull requests and issues by `user` in other people's public repositories are found by themselves; list one here only to set its kind or its line. Everything GitHub search cannot see goes here by URL: a comment, a forum topic, a RIPE Atlas probe, a published security advisory. A security advisory is added only after the vendor has published it: a row whose link is not public fails the run. Kinds: code, docs, bug, security, guide, infra. `skip` drops a found URL from the log.",
+  "user": "morgunovtech",
+  "forum_users": {
+    "community.zimaspace.com": "morgunovtech"
+  },
+  "items": [
+    {"url": "https://github.com/networkupstools/nut-ddl/pull/73", "kind": "code"},
+    {"url": "https://github.com/networkupstools/nut/pull/3918", "kind": "code"},
+    {"url": "https://github.com/nager/Nager.Date/pull/1233", "kind": "code"},
+    {"url": "https://github.com/IceWhaleTech/Mod-Store/pull/21", "kind": "code"},
+    {"url": "https://github.com/cloudflare/cloudflare-docs/pull/36138", "kind": "docs"},
+    {"url": "https://github.com/cloudflare/cloudflare-docs/pull/36139", "kind": "docs"},
+    {"url": "https://github.com/IceWhaleTech/ZimaDocs/pull/81", "kind": "docs"},
+    {"url": "https://github.com/IceWhaleTech/ZimaDocs/pull/82", "kind": "docs"},
+    {"url": "https://github.com/naptha/tesseract.js/pull/1098", "kind": "docs"},
+    {
+      "url": "https://github.com/IceWhaleTech/ZimaOS/issues/667#issuecomment-7460612202",
+      "kind": "bug",
+      "what": "Why the UPS outlets never power-cycle after a ZimaOS shutdown (`nutshutdown` does not send kill-power), a workaround, and a module that applies it"
+    },
+    {
+      "url": "https://github.com/IceWhaleTech/ZimaOS/issues/485#issuecomment-7462253121",
+      "kind": "bug",
+      "what": "Cause of the Tailscale app's restart loop (the entrypoint does not `exec tailscaled`) and a fix"
+    },
+    {
+      "url": "https://github.com/IceWhaleTech/ZimaOS/issues/484#issuecomment-7464617193",
+      "kind": "bug",
+      "what": "Another UPS the ZimaOS interface does not list: Megatec units on `nutdrv_qx` (USB 0665:5161)"
+    },
+    {
+      "url": "https://github.com/IceWhaleTech/CasaOS-AppStore/pull/1115#issuecomment-7464617616",
+      "kind": "bug",
+      "what": "Review of the Tailscale app fix: the port change alone leaves the container alive only while `tailscale web` runs"
+    },
+    {"url": "https://community.zimaspace.com/t/9774", "kind": "guide"},
+    {"url": "https://community.zimaspace.com/t/9776", "kind": "guide"},
+    {"url": "https://community.zimaspace.com/t/9778", "kind": "guide"},
+    {
+      "url": "https://atlas.ripe.net/probes/1019488/",
+      "kind": "infra",
+      "what": "A RIPE Atlas software probe on a home server: it runs the ping, traceroute, DNS and TLS measurements RIPE NCC assigns, and the results are open data for anyone studying the internet"
+    }
+  ],
+  "skip": []
+}

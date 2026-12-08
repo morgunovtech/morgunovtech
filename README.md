@@ -29,3 +29,7 @@ I build small, useful tools around privacy, monitoring and security. Most of the
 - **Shipped properly.** Every repository has CI, Dependabot and secret scanning, and every change goes through a pull request.
 
 The long version, with links to the pull requests behind each point: [HOW-I-BUILD.md](HOW-I-BUILD.md) · [по-русски](HOW-I-BUILD.ru.md).
+
+## Contributions
+
+What I have sent to other people's projects — code, device data, documentation, bug reports, guides, a RIPE Atlas probe — with a link that proves each row and the project's own status for it: [CONTRIBUTIONS.md](CONTRIBUTIONS.md). The list updates itself every day.
