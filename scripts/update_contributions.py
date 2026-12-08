@@ -164,9 +164,10 @@ class Log:
     def comment(self, owner, name, num, cid, url):
         c = gh(f"repos/{owner}/{name}/issues/comments/{cid}", self.token)
         self.mine(c["user"]["login"], url)
-        if not c["issue_url"].lower().endswith(f"/repos/{owner}/{name}/issues/{num}".lower()):
-            raise Dead(f"{url}: the comment belongs to {c['issue_url']}, not #{num}")
         parent = gh(f"repos/{owner}/{name}/issues/{num}", self.token)
+        # Both URLs come back canonical from the API, so a renamed repo still matches.
+        if c["issue_url"].lower() != parent["url"].lower():
+            raise Dead(f"{url}: the comment belongs to {c['issue_url']}, not #{num}")
         where = "PR" if parent.get("pull_request") else "Issue"
         return dict(date=day(c["created_at"]), project=self.repo(owner, name),
                     what=f"On «{parent['title']}»", status=f"{where}: {self.issue_state(parent).lower()}",
