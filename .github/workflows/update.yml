@@ -1,4 +1,4 @@
-name: Update projects table
+name: Update projects table and contributions
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [projects.json, scripts/update_readme.py]
+    paths: [projects.json, contributions.json, scripts/update_readme.py, scripts/update_contributions.py]
 
 permissions:
   contents: write
@@ -26,11 +26,17 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
-      - name: Commit if the table changed
+      # Every link and author is checked; a dead link fails this step and
+      # leaves CONTRIBUTIONS.md as it was, the projects table still commits.
+      - run: python scripts/update_contributions.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit what changed
+        if: ${{ !cancelled() }}
         run: |
-          if ! git diff --quiet README.md; then
+          if ! git diff --quiet README.md CONTRIBUTIONS.md; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -am "Update projects table"
+            git commit -am "Update projects table and contributions"
             git push
           fi

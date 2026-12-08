@@ -1,0 +1,78 @@
+# Contributions
+
+A log of work done for other people's open projects: code and data sent upstream, documentation, bug reports, guides and public infrastructure. It is a record, not a portfolio: a row is here because a link in it lets anyone check it, and its status says how the project took it.
+
+**26** contributions to **15** projects since 2026‑12‑06 · **1** accepted upstream (merged, or a published advisory).
+
+How this list is kept:
+
+- Pull requests and issues by [morgunovtech](https://github.com/morgunovtech) in other people's public repositories appear by themselves; [contributions.json](contributions.json) adds what GitHub search cannot see — comments, forum topics, a RIPE Atlas probe.
+- [scripts/update_contributions.py](scripts/update_contributions.py) rebuilds this file every day. It checks each link and its author; a dead link or a wrong author stops the run instead of staying in the list.
+- Statuses come from the projects themselves: who merged a pull request, and the commit it became.
+- Security reports appear only after the vendor has published the advisory.
+- The [history of this file](https://github.com/morgunovtech/morgunovtech/commits/main/CONTRIBUTIONS.md) shows when each row appeared.
+
+Stars (★) are the project's own count on GitHub, to show how many people use it.
+
+## Code and data
+
+Changes to other projects' code and device or holiday databases.
+
+| Date | Project | What | Status | Proof |
+|---|---|---|---|---|
+| 2026‑12‑08 | [martinjw/Holiday](https://github.com/martinjw/Holiday) ★250 | Add Uzbekistan (UzbekistanPublicHoliday, "UZ") | Open, in review | [PR #181](https://github.com/martinjw/Holiday/pull/181) |
+| 2026‑12‑08 | [rickar/cal](https://github.com/rickar/cal) ★400 | feat(uz): add Uzbekistan holidays | Open, in review | [PR #168](https://github.com/rickar/cal/pull/168) |
+| 2026‑12‑07 | [IceWhaleTech/Mod-Store](https://github.com/IceWhaleTech/Mod-Store) ★9 | feat: add zima-nut (UPS power-loss protection) to the module index | Open, in review | [PR #21](https://github.com/IceWhaleTech/Mod-Store/pull/21) |
+| 2026‑12‑07 | [nager/Nager.Date](https://github.com/nager/Nager.Date) ★1.4k | Uzbekistan - Add holiday provider | Open, in review | [PR #1233](https://github.com/nager/Nager.Date/pull/1233) |
+| 2026‑12‑06 | [networkupstools/nut-ddl](https://github.com/networkupstools/nut-ddl) ★7 | Add Hikvision DS-UPS2000 (nutdrv_qx, megatec, USB 0665:5161) | Merged by [jimklimov](https://github.com/jimklimov), 2026‑12‑06 | [PR #73](https://github.com/networkupstools/nut-ddl/pull/73) · [commit e459218](https://github.com/networkupstools/nut-ddl/commit/e459218f3274c6e91f06e50027b67f98dd205f87) |
+| 2026‑12‑06 | [networkupstools/nut](https://github.com/networkupstools/nut) ★4.5k | data/driver.list.in: add Hikvision DS-UPS2000 (nutdrv_qx, USB 0665:5161) | Approved by [jimklimov](https://github.com/jimklimov), awaiting merge | [PR #3918](https://github.com/networkupstools/nut/pull/3918) |
+
+## Documentation
+
+Corrections and new pages in official documentation.
+
+| Date | Project | What | Status | Proof |
+|---|---|---|---|---|
+| 2026‑12‑07 | [IceWhaleTech/ZimaDocs](https://github.com/IceWhaleTech/ZimaDocs) ★38 | docs(ups): explain why a non-usbhid UPS is not listed; fix typo | Open, in review | [PR #82](https://github.com/IceWhaleTech/ZimaDocs/pull/82) |
+| 2026‑12‑07 | [IceWhaleTech/ZimaDocs](https://github.com/IceWhaleTech/ZimaDocs) ★38 | docs: add Jellyfin hardware transcoding guide for ZimaBoard 2 | Open, in review | [PR #81](https://github.com/IceWhaleTech/ZimaDocs/pull/81) |
+| 2026‑12‑07 | [cloudflare/cloudflare-docs](https://github.com/cloudflare/cloudflare-docs) ★5.6k | [Bots] Note that Content-Signal applies per user-agent group | Open, in review | [PR #36139](https://github.com/cloudflare/cloudflare-docs/pull/36139) |
+| 2026‑12‑07 | [cloudflare/cloudflare-docs](https://github.com/cloudflare/cloudflare-docs) ★5.6k | [Pages] Note that HEAD requests do not invoke onRequestGet | Open, in review | [PR #36138](https://github.com/cloudflare/cloudflare-docs/pull/36138) |
+| 2026‑12‑07 | [naptha/tesseract.js](https://github.com/naptha/tesseract.js) ★38.9k | Add FAQ entry on page segmentation mode for photos | Open, in review | [PR #1098](https://github.com/naptha/tesseract.js/pull/1098) |
+
+## Bug reports and analysis
+
+Reports with steps to reproduce, and root causes added to existing reports.
+
+| Date | Project | What | Status | Proof |
+|---|---|---|---|---|
+| 2026‑12‑08 | [googlefonts/lang](https://github.com/googlefonts/lang) ★48 | uz_Latn: revised Uzbek alphabet of 2026 (Law OʻRQ-1184) | Open | [#284](https://github.com/googlefonts/lang/issues/284) |
+| 2026‑12‑07 | [IBM/plex](https://github.com/IBM/plex) ★11.8k | Sans, Serif, Sans Condensed: U+02BB ʻ and U+02BC ʼ are wider than `o`, leaving gaps in Uzbek words | Open | [#747](https://github.com/IBM/plex/issues/747) |
+| 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.2k | Why the UPS outlets never power-cycle after a ZimaOS shutdown (`nutshutdown` does not send kill-power), a workaround, and a module that applies it | Issue: open | [comment](https://github.com/IceWhaleTech/ZimaOS/issues/667#issuecomment-7460612202) on #667 |
+| 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.2k | Cause of the Tailscale app's restart loop (the entrypoint does not `exec tailscaled`) and a fix | Issue: open | [comment](https://github.com/IceWhaleTech/ZimaOS/issues/485#issuecomment-7462253121) on #485 |
+| 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.2k | Another UPS the ZimaOS interface does not list: Megatec units on `nutdrv_qx` (USB 0665:5161) | Issue: open | [comment](https://github.com/IceWhaleTech/ZimaOS/issues/484#issuecomment-7464617193) on #484 |
+| 2026‑12‑06 | [IceWhaleTech/CasaOS-AppStore](https://github.com/IceWhaleTech/CasaOS-AppStore) ★380 | Review of the Tailscale app fix: the port change alone leaves the container alive only while `tailscale web` runs | PR: open | [comment](https://github.com/IceWhaleTech/CasaOS-AppStore/pull/1115#issuecomment-7464617616) on #1115 |
+| 2026‑12‑06 | [networkupstools/nut-ddl](https://github.com/networkupstools/nut-ddl) ★7 | DDL: Hikvision DS-UPS2000 (nutdrv_qx, megatec, USB ID 0665:5161, firmware V3.65) | Closed as completed, 2026‑12‑06 | [#72](https://github.com/networkupstools/nut-ddl/issues/72) |
+| 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.2k | [Feature request] Ship util-linux `runuser` and a full `setpriv` (root scripts cannot drop privileges the usual way) | Open | [#675](https://github.com/IceWhaleTech/ZimaOS/issues/675) |
+| 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.2k | Root's interactive shell aliases `stat` to an uptime/memory printout, breaking commands that use stat(1) | Open | [#674](https://github.com/IceWhaleTech/ZimaOS/issues/674) |
+| 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.2k | Docker has no log rotation and no live-restore by default: container logs grow without limit on the eMMC | Open | [#673](https://github.com/IceWhaleTech/ZimaOS/issues/673) |
+| 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.2k | Time Machine shares keep every thinned band in .recycle (Samba recycle bin) and fill the disk | Open | [#672](https://github.com/IceWhaleTech/ZimaOS/issues/672) |
+
+## Guides
+
+Step-by-step guides in community forums for problems that had no written answer.
+
+| Date | Project | What | Status | Proof |
+|---|---|---|---|---|
+| 2026‑12‑06 | [community.zimaspace.com](https://community.zimaspace.com/) | Guide: encrypted off-site backup of a ZimaOS RAID to Backblaze B2 with restic (nightly, self-checking) | Published · 0 replies | [topic 9778](https://community.zimaspace.com/t/guide-encrypted-off-site-backup-of-a-zimaos-raid-to-backblaze-b2-with-restic-nightly-self-checking/9778) |
+| 2026‑12‑06 | [community.zimaspace.com](https://community.zimaspace.com/) | AdGuard Home on ZimaOS for the home LAN *and* every Tailscale device (ad blocking away from home, Zima as exit node) | Published · 0 replies | [topic 9776](https://community.zimaspace.com/t/adguard-home-on-zimaos-for-the-home-lan-and-every-tailscale-device-ad-blocking-away-from-home-zima-as-exit-node/9776) |
+| 2026‑12‑06 | [community.zimaspace.com](https://community.zimaspace.com/) | ZimaBoard behind a UPS: clean shutdown on battery AND automatic boot when mains returns (NUT on ZimaOS, workaround for the killpower bug) | Published · 0 replies | [topic 9774](https://community.zimaspace.com/t/zimaboard-behind-a-ups-clean-shutdown-on-battery-and-automatic-boot-when-mains-returns-nut-on-zimaos-workaround-for-the-killpower-bug/9774) |
+
+## Public infrastructure
+
+Machines that do work for an open dataset.
+
+| Date | Project | What | Status | Proof |
+|---|---|---|---|---|
+| 2026‑12‑06 | [RIPE Atlas](https://atlas.ripe.net/) | A RIPE Atlas software probe on a home server: it runs the ping, traceroute, DNS and TLS measurements RIPE NCC assigns, and the results are open data for anyone studying the internet | Connected | [probe 1019488](https://atlas.ripe.net/probes/1019488/) |
+
+<sub>Rebuilt daily; a run that changes nothing writes nothing.</sub>
