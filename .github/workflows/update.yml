@@ -11,11 +11,20 @@ on:
 permissions:
   contents: write
 
+# One run at a time: a merge, the schedule and a manual run each commit to
+# main, and two at once reject each other's push. A queued run waits.
+concurrency:
+  group: profile-update
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
+      # main as it is now, not the commit that triggered a run that waited.
       - uses: actions/checkout@v7
+        with:
+          ref: main
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
@@ -31,12 +40,29 @@ jobs:
       - run: python scripts/update_contributions.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # main can still move between checkout and push (a merge by hand). Then
+      # start over from the new main and rebuild both files there: they are
+      # generated, so a rebuild replaces a rebase that could conflict.
       - name: Commit what changed
         if: ${{ !cancelled() }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: |
-          if ! git diff --quiet README.md CONTRIBUTIONS.md; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -am "Update projects table and contributions"
-            git push
-          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # A rebuild that fails still lets the other file commit, but the
+          # run ends red, as the first build's failure does.
+          failed=0
+          for attempt in 1 2 3; do
+            git diff --quiet README.md CONTRIBUTIONS.md && exit "$failed"
+            git commit -qam "Update projects table and contributions"
+            git push && exit "$failed"
+            echo "main moved, rebuilding on it (attempt $attempt)"
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            failed=0
+            python scripts/update_readme.py || failed=1
+            python scripts/update_contributions.py || failed=1
+          done
+          exit 1

@@ -9,7 +9,7 @@ How this list is kept:
 - Pull requests and issues by [morgunovtech](https://github.com/morgunovtech) in other people's public repositories appear by themselves; [contributions.json](contributions.json) adds what GitHub search cannot see — comments, forum topics, a RIPE Atlas probe.
 - [scripts/update_contributions.py](scripts/update_contributions.py) rebuilds this file every day. It checks each link and its author; a dead link or a wrong author stops the run instead of staying in the list.
 - Statuses come from the projects themselves: who merged a pull request, and the commit it became.
-- Security reports appear only after the vendor has published the advisory.
+- Security reports appear only once fixed: with the published advisory, or with the public fix while the vendor keeps the advisory private.
 - The [history of this file](https://github.com/morgunovtech/morgunovtech/commits/main/CONTRIBUTIONS.md) shows when each row appeared.
 
 Stars (★) are the project's own count on GitHub, to show how many people use it.

@@ -7,8 +7,11 @@ account in `forum_users`, a RIPE Atlas probe must be public. Pull requests
 and issues by `user` in other people's public repositories are found through
 GitHub search; contributions.json adds what search cannot see and sets kinds.
 
-A security advisory is shown only once the vendor has published it: its page
-is fetched without a token, and a 404 there fails the run instead of writing.
+A security report is shown only once it is fixed: either its advisory is
+published (the page is fetched without a token, and a 404 fails the run), or
+the advisory is still private but the fix is public — then the item links the
+fix (a release note, a commit) and carries its own date, project and line,
+written without the details of the attack.
 Any other dead link or wrong author fails the run too, so the log never holds
 a row nobody can check.
 
@@ -34,7 +37,7 @@ SECTIONS = [
     ("code", "Code and data", "Changes to other projects' code and device or holiday databases."),
     ("docs", "Documentation", "Corrections and new pages in official documentation."),
     ("bug", "Bug reports and analysis", "Reports with steps to reproduce, and root causes added to existing reports."),
-    ("security", "Security disclosures", "Vulnerabilities reported privately; listed after the vendor published the advisory."),
+    ("security", "Security disclosures", "Vulnerabilities reported privately; listed once fixed — the published advisory, or the public fix while the advisory stays private."),
     ("guide", "Guides", "Step-by-step guides in community forums for problems that had no written answer."),
     ("infra", "Public infrastructure", "Machines that do work for an open dataset."),
 ]
@@ -207,6 +210,18 @@ class Log:
                     status=f"{p['status']['name']}", proof=f"[probe {pid}](https://atlas.ripe.net/probes/{pid}/)",
                     accepted=False)
 
+    def page(self, it: dict) -> dict:
+        """An item GitHub cannot describe: its fields are written by hand, its link must open for anyone."""
+        url = it["url"]
+        code = get(url, raw=True)
+        if code != 200:
+            raise Dead(f"{url}: HTTP {code} without a token")
+        missing = [k for k in ("date", "project", "what") if not it.get(k)]
+        if missing:
+            raise Dead(f"{url}: a hand-written item needs {', '.join(missing)}")
+        return dict(date=it["date"], project=it["project"], what=it["what"], status=it.get("status", ""),
+                    proof=f"[{it.get('proof', 'source')}]({url})", accepted=bool(it.get("accepted")))
+
     def row(self, url: str) -> dict:
         for rx, fn in ((GH_COMMENT, self.comment), (GH_PR, self.pull), (GH_ISSUE, self.issue),
                        (GH_GHSA, self.advisory), (RIPE, self.probe), (DISCOURSE, self.forum)):
@@ -250,7 +265,8 @@ def render(sections: dict[str, list[dict]], total: int, projects: int, merged: i
         "- [scripts/update_contributions.py](scripts/update_contributions.py) rebuilds this file every day. It checks"
         " each link and its author; a dead link or a wrong author stops the run instead of staying in the list.",
         "- Statuses come from the projects themselves: who merged a pull request, and the commit it became.",
-        "- Security reports appear only after the vendor has published the advisory.",
+        "- Security reports appear only once fixed: with the published advisory, or with the public fix while"
+        " the vendor keeps the advisory private.",
         "- The [history of this file](https://github.com/morgunovtech/morgunovtech/commits/main/CONTRIBUTIONS.md)"
         " shows when each row appeared.",
         "",
@@ -277,10 +293,13 @@ def main() -> int:
 
     kinds = log.found()
     whats: dict[str, str] = {}
+    pages: dict[str, dict] = {}
     for it in cfg["items"]:
         kinds[it["url"]] = it["kind"]
         if it.get("what"):
             whats[it["url"]] = it["what"]
+        if it.get("date"):
+            pages[it["url"]] = it
     for url in cfg.get("skip", []):
         kinds.pop(url, None)
 
@@ -291,7 +310,7 @@ def main() -> int:
             errors.append(f"{url}: unknown kind {kind!r}")
             continue
         try:
-            r = log.row(url)
+            r = log.page(pages[url]) if url in pages else log.row(url)
         except Dead as e:
             errors.append(str(e))
             continue
