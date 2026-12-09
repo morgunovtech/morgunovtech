@@ -34,6 +34,16 @@
       "kind": "bug",
       "what": "Review of the Tailscale app fix: the port change alone leaves the container alive only while `tailscale web` runs"
     },
+    {
+      "url": "https://github.com/google-ai-edge/mediapipe/issues/6407#issuecomment-7469185307",
+      "kind": "bug",
+      "what": "How a web page stops the Tasks usage logger today (a guard on fetch, XHR and sendBeacon), and what the privacy notice could say while an opt-out stays ruled out: the host, the 60 s cadence, blocking"
+    },
+    {
+      "url": "https://github.com/googlefonts/glyphsets/issues/9#issuecomment-7523855416",
+      "kind": "bug",
+      "what": "Uzbek's revised Latin alphabet (Law OʻRQ-1184, in force from 2027-04-22): add U+02BB and U+02BC to GF Latin Core, or uz_Latn as a Core exception"
+    },
     {"url": "https://community.zimaspace.com/t/9774", "kind": "guide"},
     {"url": "https://community.zimaspace.com/t/9776", "kind": "guide"},
     {"url": "https://community.zimaspace.com/t/9778", "kind": "guide"},
