@@ -2,7 +2,7 @@
 
 A log of work done for other people's open projects: code and data sent upstream, documentation, bug reports, guides and public infrastructure. It is a record, not a portfolio: a row is here because a link in it lets anyone check it, and its status says how the project took it.
 
-**28** contributions to **17** projects since 2026‑12‑06 · **3** accepted upstream (merged, or a published advisory).
+**28** contributions to **17** projects since 2026‑12‑06 · **4** accepted upstream (merged, or a published advisory).
 
 How this list is kept:
 
@@ -20,7 +20,7 @@ Changes to other projects' code and device or holiday databases.
 
 | Date | Project | What | Status | Proof |
 |---|---|---|---|---|
-| 2026‑12‑08 | [martinjw/Holiday](https://github.com/martinjw/Holiday) ★250 | Add Uzbekistan (UzbekistanPublicHoliday, "UZ") | Open, in review | [PR #181](https://github.com/martinjw/Holiday/pull/181) |
+| 2026‑12‑08 | [martinjw/Holiday](https://github.com/martinjw/Holiday) ★250 | Add Uzbekistan (UzbekistanPublicHoliday, "UZ") | Merged by [martinjw](https://github.com/martinjw), 2026‑12‑10 | [PR #181](https://github.com/martinjw/Holiday/pull/181) · [commit 6d8aaf4](https://github.com/martinjw/Holiday/commit/6d8aaf46614f1f3a1a51757ff5ee5c2591a35a86) |
 | 2026‑12‑08 | [rickar/cal](https://github.com/rickar/cal) ★400 | feat(uz): add Uzbekistan holidays | Open, in review | [PR #168](https://github.com/rickar/cal/pull/168) |
 | 2026‑12‑07 | [IceWhaleTech/Mod-Store](https://github.com/IceWhaleTech/Mod-Store) ★9 | feat: add zima-nut (UPS power-loss protection) to the module index | Open, in review | [PR #21](https://github.com/IceWhaleTech/Mod-Store/pull/21) |
 | 2026‑12‑07 | [nager/Nager.Date](https://github.com/nager/Nager.Date) ★1.4k | Uzbekistan - Add holiday provider | Merged by [tinohager](https://github.com/tinohager), 2026‑12‑08 | [PR #1233](https://github.com/nager/Nager.Date/pull/1233) · [commit 685016f](https://github.com/nager/Nager.Date/commit/685016f6159d5de64c09389b63f81b3f76f0d9fa) |
