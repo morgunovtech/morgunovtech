@@ -2,7 +2,7 @@
 
 A log of work done for other people's open projects: code and data sent upstream, documentation, bug reports, guides and public infrastructure. It is a record, not a portfolio: a row is here because a link in it lets anyone check it, and its status says how the project took it.
 
-**28** contributions to **17** projects since 2026‑12‑06 · **5** accepted upstream (merged, or a published advisory).
+**35** contributions to **22** projects since 2026‑12‑06 · **5** accepted upstream (merged, or a published advisory).
 
 How this list is kept:
 
@@ -20,6 +20,12 @@ Changes to other projects' code and device or holiday databases.
 
 | Date | Project | What | Status | Proof |
 |---|---|---|---|---|
+| 2026‑12‑13 | [commenthol/date-holidays](https://github.com/commenthol/date-holidays) ★1.1k | fix(UZ): weekend rule only since 2023-04-30, Eid dates from the resolutions | Open, in review | [PR #751](https://github.com/commenthol/date-holidays/pull/751) |
+| 2026‑12‑13 | [azuyalabs/yasumi](https://github.com/azuyalabs/yasumi) ★1.1k | feat: add Uzbekistan holiday provider | Open, in review | [PR #442](https://github.com/azuyalabs/yasumi/pull/442) |
+| 2026‑12‑13 | [holidays/definitions](https://github.com/holidays/definitions) ★110 | Add Uzbekistan | Open, in review | [PR #422](https://github.com/holidays/definitions/pull/422) |
+| 2026‑12‑13 | [focus-shift/jollyday](https://github.com/focus-shift/jollyday) ★140 | Uzbekistan: fix start years, rename 9 May, add Monday moves and Eid dates set by resolution | Open, in review | [PR #1644](https://github.com/focus-shift/jollyday/pull/1644) |
+| 2026‑12‑13 | [AveyCole/Supermodel](https://github.com/AveyCole/Supermodel) ★26 | Portable emulator bench: voice-loop PCM parity and instruction counts | Open, in review | [PR #134](https://github.com/AveyCole/Supermodel/pull/134) |
+| 2026‑12‑13 | [nager/Nager.Date](https://github.com/nager/Nager.Date) ★1.4k | Uzbekistan - Add Eid dates 2006-2019, Nowruz from 1991 | Open, in review | [PR #1239](https://github.com/nager/Nager.Date/pull/1239) |
 | 2026‑12‑08 | [martinjw/Holiday](https://github.com/martinjw/Holiday) ★250 | Add Uzbekistan (UzbekistanPublicHoliday, "UZ") | Merged by [martinjw](https://github.com/martinjw), 2026‑12‑10 | [PR #181](https://github.com/martinjw/Holiday/pull/181) · [commit 6d8aaf4](https://github.com/martinjw/Holiday/commit/6d8aaf46614f1f3a1a51757ff5ee5c2591a35a86) |
 | 2026‑12‑08 | [rickar/cal](https://github.com/rickar/cal) ★400 | feat(uz): add Uzbekistan holidays | Merged by [rickar](https://github.com/rickar), 2026‑12‑12 | [PR #168](https://github.com/rickar/cal/pull/168) · [commit dd0bdb8](https://github.com/rickar/cal/commit/dd0bdb831998bab6ab5d925abb55cbec1d627862) |
 | 2026‑12‑07 | [IceWhaleTech/Mod-Store](https://github.com/IceWhaleTech/Mod-Store) ★10 | feat: add zima-nut (UPS power-loss protection) to the module index | Open, in review | [PR #21](https://github.com/IceWhaleTech/Mod-Store/pull/21) |
@@ -45,6 +51,7 @@ Reports with steps to reproduce, and root causes added to existing reports.
 
 | Date | Project | What | Status | Proof |
 |---|---|---|---|---|
+| 2026‑12‑13 | [AveyCole/Supermodel](https://github.com/AveyCole/Supermodel) ★26 | Offer to help with CPU headroom and voice cuts on 3.08 | Open | [#133](https://github.com/AveyCole/Supermodel/issues/133) |
 | 2026‑12‑08 | [googlefonts/glyphsets](https://github.com/googlefonts/glyphsets) ★120 | Uzbek's revised Latin alphabet (Law OʻRQ-1184, in force from 2027-04-22): add U+02BB and U+02BC to GF Latin Core, or uz_Latn as a Core exception | Issue: open | [comment](https://github.com/googlefonts/glyphsets/issues/9#issuecomment-7523855416) on #9 |
 | 2026‑12‑08 | [googlefonts/lang](https://github.com/googlefonts/lang) ★48 | uz_Latn: revised Uzbek alphabet of 2026 (Law OʻRQ-1184) | Open | [#284](https://github.com/googlefonts/lang/issues/284) |
 | 2026‑12‑07 | [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) ★38.1k | How a web page stops the Tasks usage logger today (a guard on fetch, XHR and sendBeacon), and what the privacy notice could say while an opt-out stays ruled out: the host, the 60 s cadence, blocking | Issue: open | [comment](https://github.com/google-ai-edge/mediapipe/issues/6407#issuecomment-7469185307) on #6407 |
