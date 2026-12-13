@@ -28,6 +28,13 @@
     "for": "Creators and professionals who want a public presence without living in the feed"
   },
   {
+    "name": "inReach → Telegram",
+    "repo": "inreach-telegram",
+    "url": "https://github.com/morgunovtech/inreach-telegram",
+    "what": "Messages and positions from a Garmin inReach in a private Telegram group, without the Messenger app or a phone: a Cloudflare Worker adds a live location while tracking, a pinned cost estimate and a silence watch for the trip. Not an SOS replacement.",
+    "for": "Hikers and travellers with an inReach whose family follows them in Telegram"
+  },
+  {
     "name": "morgunov.tech",
     "repo": "about-me-page",
     "url": "https://s.morgunov.tech/en/",
