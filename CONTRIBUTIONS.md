@@ -2,7 +2,7 @@
 
 A log of work done for other people's open projects: code and data sent upstream, documentation, bug reports, guides and public infrastructure. It is a record, not a portfolio: a row is here because a link in it lets anyone check it, and its status says how the project took it.
 
-**45** contributions to **28** projects since 2026‑12‑06 · **10** accepted upstream (merged, or a published advisory).
+**45** contributions to **28** projects since 2026‑12‑06 · **11** accepted upstream (merged, or a published advisory).
 
 How this list is kept:
 
@@ -22,9 +22,9 @@ Changes to other projects' code and device or holiday databases.
 |---|---|---|---|---|
 | 2026‑12‑15 | [lissy93/awesome-privacy](https://github.com/lissy93/awesome-privacy) ★10.2k | Adds Fingerprint to Online Tools | Closed without merge | [PR #948](https://github.com/lissy93/awesome-privacy/pull/948) |
 | 2026‑12‑15 | [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) ★31.9k | Add FoundYou to Image Analysis | Closed without merge | [PR #1557](https://github.com/jivoi/awesome-osint/pull/1557) |
-| 2026‑12‑14 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) ★6.3k | Add TofsDevOps to Tools | Merged by [ebertti](https://github.com/ebertti), 2026‑12‑14 | [PR #574](https://github.com/ebertti/awesome-telegram/pull/574) · [commit 956f442](https://github.com/ebertti/awesome-telegram/commit/956f44261695d06f94339d35b642a379dd8d2830) |
-| 2026‑12‑14 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) ★6.3k | Add SocialTracker to Tools | Open, in review | [PR #573](https://github.com/ebertti/awesome-telegram/pull/573) |
-| 2026‑12‑14 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) ★6.3k | Add inReach → Telegram to Tools | Merged by [ebertti](https://github.com/ebertti), 2026‑12‑14 | [PR #572](https://github.com/ebertti/awesome-telegram/pull/572) · [commit e6ed584](https://github.com/ebertti/awesome-telegram/commit/e6ed584d659895e6b7afbfa90ecf4b3d5ee932d7) |
+| 2026‑12‑14 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) ★6.4k | Add TofsDevOps to Tools | Merged by [ebertti](https://github.com/ebertti), 2026‑12‑14 | [PR #574](https://github.com/ebertti/awesome-telegram/pull/574) · [commit 956f442](https://github.com/ebertti/awesome-telegram/commit/956f44261695d06f94339d35b642a379dd8d2830) |
+| 2026‑12‑14 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) ★6.4k | Add SocialTracker to Tools | Open, in review | [PR #573](https://github.com/ebertti/awesome-telegram/pull/573) |
+| 2026‑12‑14 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) ★6.4k | Add inReach → Telegram to Tools | Merged by [ebertti](https://github.com/ebertti), 2026‑12‑14 | [PR #572](https://github.com/ebertti/awesome-telegram/pull/572) · [commit e6ed584](https://github.com/ebertti/awesome-telegram/commit/e6ed584d659895e6b7afbfa90ecf4b3d5ee932d7) |
 | 2026‑12‑14 | [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) ★15.7k | Add FoundYou to Others | Closed without merge | [PR #378](https://github.com/zhuima/awesome-cloudflare/pull/378) |
 | 2026‑12‑14 | [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) ★15.7k | Add Fingerprint to Others | Closed without merge | [PR #377](https://github.com/zhuima/awesome-cloudflare/pull/377) |
 | 2026‑12‑14 | [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) ★15.7k | Add inreach-telegram to Email | Closed without merge | [PR #376](https://github.com/zhuima/awesome-cloudflare/pull/376) |
@@ -33,7 +33,7 @@ Changes to other projects' code and device or holiday databases.
 | 2026‑12‑13 | [commenthol/date-holidays](https://github.com/commenthol/date-holidays) ★1.1k | fix(UZ): weekend rule only since 2023-04-30, Eid dates from the resolutions | Open, in review | [PR #751](https://github.com/commenthol/date-holidays/pull/751) |
 | 2026‑12‑13 | [azuyalabs/yasumi](https://github.com/azuyalabs/yasumi) ★1.1k | feat: add Uzbekistan holiday provider | Merged by [stelgenhof](https://github.com/stelgenhof), 2026‑12‑14 | [PR #442](https://github.com/azuyalabs/yasumi/pull/442) · [commit ef5b178](https://github.com/azuyalabs/yasumi/commit/ef5b17861fb352eec6a3f390993752eef71ae727) |
 | 2026‑12‑13 | [holidays/definitions](https://github.com/holidays/definitions) ★110 | Add Uzbekistan | Merged by [ppeble](https://github.com/ppeble), 2026‑12‑14 | [PR #422](https://github.com/holidays/definitions/pull/422) · [commit 948461c](https://github.com/holidays/definitions/commit/948461c97548844670343ada4b980e481ca4f3ab) |
-| 2026‑12‑13 | [focus-shift/jollyday](https://github.com/focus-shift/jollyday) ★140 | Uzbekistan: fix start years, rename 9 May, add Monday moves and Eid dates set by resolution | Open, in review | [PR #1644](https://github.com/focus-shift/jollyday/pull/1644) |
+| 2026‑12‑13 | [focus-shift/jollyday](https://github.com/focus-shift/jollyday) ★140 | Uzbekistan: fix start years, rename 9 May, add Monday moves and Eid dates set by resolution | Merged by [derTobsch](https://github.com/derTobsch), 2026‑12‑17 | [PR #1644](https://github.com/focus-shift/jollyday/pull/1644) · [commit 3671d54](https://github.com/focus-shift/jollyday/commit/3671d54f99ca52abbd8d8eb65104917e4aa810e4) |
 | 2026‑12‑13 | [AveyCole/Supermodel](https://github.com/AveyCole/Supermodel) ★26 | Portable emulator bench: voice-loop PCM parity and instruction counts | Open, in review | [PR #134](https://github.com/AveyCole/Supermodel/pull/134) |
 | 2026‑12‑13 | [nager/Nager.Date](https://github.com/nager/Nager.Date) ★1.4k | Uzbekistan - Add Eid dates 2006-2019, Nowruz from 1991 | Open, in review | [PR #1239](https://github.com/nager/Nager.Date/pull/1239) |
 | 2026‑12‑08 | [martinjw/Holiday](https://github.com/martinjw/Holiday) ★250 | Add Uzbekistan (UzbekistanPublicHoliday, "UZ") | Merged by [martinjw](https://github.com/martinjw), 2026‑12‑10 | [PR #181](https://github.com/martinjw/Holiday/pull/181) · [commit 6d8aaf4](https://github.com/martinjw/Holiday/commit/6d8aaf46614f1f3a1a51757ff5ee5c2591a35a86) |
