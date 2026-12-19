@@ -19,19 +19,21 @@ jobs:
       pull-requests: read
     runs-on: ubuntu-latest
     steps:
-      - uses: morgunovtech/ci/secrets@e447d3682eb01358db899475e50b3de175450bbf # v0.1.1
+      - uses: morgunovtech/ci/secrets@e15f22a8588b366f3458bcd79165a8dc7839ef50 # v0.3.1
 
-  # The script only runs for real with a token (update.yml); here it has to
-  # at least parse on the Python update.yml uses.
+  # The scripts only run for real with a token (update.yml); here they parse on
+  # the Python update.yml uses and pass their offline tests.
   compile:
     name: compile
     permissions:
       contents: read
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.13"
       - run: python -m py_compile scripts/update_readme.py scripts/update_contributions.py
-      - run: python -c "import json; json.load(open('contributions.json'))"
+      # Both scripts against a GitHub that answers badly (no data, a dropped
+      # connection, an incomplete search), and the two JSON files they read.
+      - run: python -m unittest discover -s tests -v
