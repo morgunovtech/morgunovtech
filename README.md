@@ -4,7 +4,7 @@ I build small, useful tools around privacy, monitoring and security. Most of the
 
 [Claude Code](https://claude.com/claude-code) writes the code; the product decisions are mine.
 
-[s.morgunov.tech](https://s.morgunov.tech/en/) · [LinkedIn](https://www.linkedin.com/in/semyon-morgunov/) · s@morgunov.tech · Tashkent
+[s.morgunov.tech](https://s.morgunov.tech/en/) · [LinkedIn](https://www.linkedin.com/in/semyon-morgunov/) · ask@morgunov.tech · Tashkent
 
 ## Projects
 
