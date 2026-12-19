@@ -18,6 +18,7 @@ a row nobody can check.
 Token: GITHUB_TOKEN (or PROFILE_TOKEN) from the environment.
 """
 
+import http.client
 import json
 import os
 import re
@@ -50,8 +51,15 @@ DISCOURSE = re.compile(r"^https://([^/]+)/t/(?:[^/]+/)?(\d+)/?$")
 RIPE = re.compile(r"^https://atlas\.ripe\.net/probes/(\d+)/?$")
 
 
+PAUSE = 5  # seconds before the second try; twice that before the third
+
+
 class Dead(Exception):
     """A link that does not prove what its row says."""
+
+
+class Incomplete(Exception):
+    """GitHub search answered with part of the list; a log built from it would lose rows."""
 
 
 def get(url: str, token: str | None = None, raw: bool = False):
@@ -69,10 +77,12 @@ def get(url: str, token: str | None = None, raw: bool = False):
                 raise Dead(f"{url}: HTTP {e.code}") from e
             if attempt == 2:
                 raise
-        except urllib.error.URLError:
+        except (OSError, http.client.HTTPException, json.JSONDecodeError):
+            # URLError, a timeout, and what urllib does not wrap: a connection the
+            # server dropped (http.client.RemoteDisconnected) or half a body.
             if attempt == 2:
                 raise
-        time.sleep(5 * (attempt + 1))
+        time.sleep(PAUSE * (attempt + 1))
 
 
 def gh(path: str, token: str):
@@ -237,7 +247,14 @@ class Log:
             page = 1
             while True:
                 query = urllib.parse.quote(f"{q} author:{self.user} -user:{self.user} is:public")
-                res = gh(f"search/issues?q={query}&per_page=100&page={page}", self.token)
+                for attempt in range(3):
+                    res = gh(f"search/issues?q={query}&per_page=100&page={page}", self.token)
+                    # Search may time out inside GitHub and say so in the body, with 200.
+                    if not res.get("incomplete_results"):
+                        break
+                    if attempt == 2:
+                        raise Incomplete(f"search «{q}», page {page}: incomplete_results after three tries")
+                    time.sleep(PAUSE * (attempt + 1))
                 for it in res["items"]:
                     out[it["html_url"]] = kind
                 if len(res["items"]) < 100:
@@ -291,7 +308,11 @@ def main() -> int:
     cfg = json.loads((ROOT / "contributions.json").read_text())
     log = Log(cfg, token)
 
-    kinds = log.found()
+    try:
+        kinds = log.found()
+    except Incomplete as e:
+        print(f"Not written — {e}", file=sys.stderr)
+        return 1
     whats: dict[str, str] = {}
     pages: dict[str, dict] = {}
     for it in cfg["items"]:

@@ -4,7 +4,7 @@ I build small, useful tools around privacy, monitoring and security. Most of the
 
 [Claude Code](https://claude.com/claude-code) writes the code; the product decisions are mine.
 
-[s.morgunov.tech](https://s.morgunov.tech/en/) · [LinkedIn](https://www.linkedin.com/in/semyon-morgunov/) · s@morgunov.tech · Tashkent
+[s.morgunov.tech](https://s.morgunov.tech/en/) · [LinkedIn](https://www.linkedin.com/in/semyon-morgunov/) · ask@morgunov.tech · Tashkent
 
 ## Projects
 
@@ -20,7 +20,7 @@ I build small, useful tools around privacy, monitoring and security. Most of the
 | **Lenses** | CLI that audits a person's public digital footprint through six perception lenses. | People checking how they look online | Closed source | 2026‑12‑07 |
 <!-- projects:end -->
 
-<sub>The Updated column refreshes itself every day from the GitHub API for the open-source rows; the closed-source row is updated by hand.</sub>
+<sub>Updated is the day of the last commit on the project's main branch, read from the GitHub API every day for the open-source rows; the closed-source row is updated by hand.</sub>
 
 ## How I build
 
