@@ -2,7 +2,7 @@
 
 A log of work done for other people's open projects: code and data sent upstream, documentation, bug reports, guides and public infrastructure. It is a record, not a portfolio: a row is here because a link in it lets anyone check it, and its status says how the project took it.
 
-**45** contributions to **28** projects since 2026‑12‑06 · **11** accepted upstream (merged, or a published advisory).
+**45** contributions to **28** projects since 2026‑12‑06 · **12** accepted upstream (merged, or a published advisory).
 
 How this list is kept:
 
@@ -52,7 +52,7 @@ Corrections and new pages in official documentation.
 | 2026‑12‑07 | [IceWhaleTech/ZimaDocs](https://github.com/IceWhaleTech/ZimaDocs) ★38 | docs(ups): explain why a non-usbhid UPS is not listed; fix typo | Open, in review | [PR #82](https://github.com/IceWhaleTech/ZimaDocs/pull/82) |
 | 2026‑12‑07 | [IceWhaleTech/ZimaDocs](https://github.com/IceWhaleTech/ZimaDocs) ★38 | docs: add Jellyfin hardware transcoding guide for ZimaBoard 2 | Open, in review | [PR #81](https://github.com/IceWhaleTech/ZimaDocs/pull/81) |
 | 2026‑12‑07 | [cloudflare/cloudflare-docs](https://github.com/cloudflare/cloudflare-docs) ★5.6k | [Bots] Note that Content-Signal applies per user-agent group | Open, in review | [PR #36139](https://github.com/cloudflare/cloudflare-docs/pull/36139) |
-| 2026‑12‑07 | [cloudflare/cloudflare-docs](https://github.com/cloudflare/cloudflare-docs) ★5.6k | [Pages] Note that HEAD requests do not invoke onRequestGet | Open, in review | [PR #36138](https://github.com/cloudflare/cloudflare-docs/pull/36138) |
+| 2026‑12‑07 | [cloudflare/cloudflare-docs](https://github.com/cloudflare/cloudflare-docs) ★5.6k | [Pages] Note that HEAD requests do not invoke onRequestGet | Merged by [irvinebroque](https://github.com/irvinebroque), 2026‑12‑21 | [PR #36138](https://github.com/cloudflare/cloudflare-docs/pull/36138) · [commit 5c4d843](https://github.com/cloudflare/cloudflare-docs/commit/5c4d843ac93e068a42a3a6d78346c36a35c39596) |
 | 2026‑12‑07 | [naptha/tesseract.js](https://github.com/naptha/tesseract.js) ★38.9k | Add FAQ entry on page segmentation mode for photos | Open, in review | [PR #1098](https://github.com/naptha/tesseract.js/pull/1098) |
 
 ## Bug reports and analysis
@@ -64,7 +64,7 @@ Reports with steps to reproduce, and root causes added to existing reports.
 | 2026‑12‑13 | [AveyCole/Supermodel](https://github.com/AveyCole/Supermodel) ★27 | Offer to help with CPU headroom and voice cuts on 3.08 | Open | [#133](https://github.com/AveyCole/Supermodel/issues/133) |
 | 2026‑12‑08 | [googlefonts/glyphsets](https://github.com/googlefonts/glyphsets) ★120 | Uzbek's revised Latin alphabet (Law OʻRQ-1184, in force from 2027-04-22): add U+02BB and U+02BC to GF Latin Core, or uz_Latn as a Core exception | Issue: open | [comment](https://github.com/googlefonts/glyphsets/issues/9#issuecomment-7523855416) on #9 |
 | 2026‑12‑08 | [googlefonts/lang](https://github.com/googlefonts/lang) ★48 | uz_Latn: revised Uzbek alphabet of 2026 (Law OʻRQ-1184) | Open | [#284](https://github.com/googlefonts/lang/issues/284) |
-| 2026‑12‑07 | [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) ★38.2k | How a web page stops the Tasks usage logger today (a guard on fetch, XHR and sendBeacon), and what the privacy notice could say while an opt-out stays ruled out: the host, the 60 s cadence, blocking | Issue: open | [comment](https://github.com/google-ai-edge/mediapipe/issues/6407#issuecomment-7469185307) on #6407 |
+| 2026‑12‑07 | [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) ★38.3k | How a web page stops the Tasks usage logger today (a guard on fetch, XHR and sendBeacon), and what the privacy notice could say while an opt-out stays ruled out: the host, the 60 s cadence, blocking | Issue: open | [comment](https://github.com/google-ai-edge/mediapipe/issues/6407#issuecomment-7469185307) on #6407 |
 | 2026‑12‑07 | [IBM/plex](https://github.com/IBM/plex) ★11.9k | Sans, Serif, Sans Condensed: U+02BB ʻ and U+02BC ʼ are wider than `o`, leaving gaps in Uzbek words | Open | [#747](https://github.com/IBM/plex/issues/747) |
 | 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.3k | Why the UPS outlets never power-cycle after a ZimaOS shutdown (`nutshutdown` does not send kill-power), a workaround, and a module that applies it | Issue: open | [comment](https://github.com/IceWhaleTech/ZimaOS/issues/667#issuecomment-7460612202) on #667 |
 | 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.3k | Cause of the Tailscale app's restart loop (the entrypoint does not `exec tailscaled`) and a fix | Issue: open | [comment](https://github.com/IceWhaleTech/ZimaOS/issues/485#issuecomment-7462253121) on #485 |
