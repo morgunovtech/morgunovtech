@@ -21,7 +21,7 @@ Changes to other projects' code and device or holiday databases.
 | Date | Project | What | Status | Proof |
 |---|---|---|---|---|
 | 2026‑12‑15 | [lissy93/awesome-privacy](https://github.com/lissy93/awesome-privacy) ★10.2k | Adds Fingerprint to Online Tools | Closed without merge | [PR #948](https://github.com/lissy93/awesome-privacy/pull/948) |
-| 2026‑12‑15 | [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) ★32k | Add FoundYou to Image Analysis | Closed without merge | [PR #1557](https://github.com/jivoi/awesome-osint/pull/1557) |
+| 2026‑12‑15 | [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) ★32.1k | Add FoundYou to Image Analysis | Closed without merge | [PR #1557](https://github.com/jivoi/awesome-osint/pull/1557) |
 | 2026‑12‑14 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) ★6.4k | Add TofsDevOps to Tools | Merged by [ebertti](https://github.com/ebertti), 2026‑12‑14 | [PR #574](https://github.com/ebertti/awesome-telegram/pull/574) · [commit 956f442](https://github.com/ebertti/awesome-telegram/commit/956f44261695d06f94339d35b642a379dd8d2830) |
 | 2026‑12‑14 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) ★6.4k | Add SocialTracker to Tools | Open, in review | [PR #573](https://github.com/ebertti/awesome-telegram/pull/573) |
 | 2026‑12‑14 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) ★6.4k | Add inReach → Telegram to Tools | Merged by [ebertti](https://github.com/ebertti), 2026‑12‑14 | [PR #572](https://github.com/ebertti/awesome-telegram/pull/572) · [commit e6ed584](https://github.com/ebertti/awesome-telegram/commit/e6ed584d659895e6b7afbfa90ecf4b3d5ee932d7) |
