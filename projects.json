@@ -7,6 +7,27 @@
     "for": "Owners of small sites and pet projects without a DevOps person"
   },
   {
+    "name": "SocialTracker",
+    "repo": "social-tracker-bot",
+    "url": "https://github.com/morgunovtech/social-tracker-bot",
+    "what": "A free, open-source Telegram bot for people who want to run their social media without getting stuck in it: it tracks your audience on Telegram, YouTube, Instagram, LinkedIn and GitHub, spots signs of a hijack and your email in data breaches, checks comments and suspicious links, and shows how people and AI find you. Quiet while all is well.",
+    "for": "Creators and professionals who want a public presence without living in the feed"
+  },
+  {
+    "name": "tg-inbox",
+    "repo": "tg-inbox",
+    "url": "https://github.com/morgunovtech/tg-inbox",
+    "what": "Zero Inbox in Telegram without losing anything important: Claude goes through your chats, shows who is waiting for your answer and which promises are overdue, drafts the replies and suggests what to archive, mute or leave. It runs on your computer with Claude Code, and nothing is sent or changed until you approve it.",
+    "for": "Managers whose work runs in Telegram and who can't afford to miss a message"
+  },
+  {
+    "name": "inReach → Telegram",
+    "repo": "inreach-telegram",
+    "url": "https://github.com/morgunovtech/inreach-telegram",
+    "what": "Messages and positions from a Garmin inReach in a private Telegram group, without the Messenger app or a phone: a Cloudflare Worker adds a live location while tracking, a pinned cost estimate and a silence watch for the trip. Not an SOS replacement.",
+    "for": "Hikers and travellers with an inReach whose family follows them in Telegram"
+  },
+  {
     "name": "Found You",
     "repo": "FoundYou",
     "url": "https://foundyou.morgunov.tech/en/",
@@ -19,26 +40,5 @@
     "url": "https://fprint.morgunov.tech/en/",
     "what": "A browser privacy check: what gets learned about you while a website opens — six steps from switching on your laptop to a loaded page, on your real data and in plain words, and what to do at each step.",
     "for": "Non-technical people who want to see who learns what about them online"
-  },
-  {
-    "name": "SocialTracker",
-    "repo": "social-tracker-bot",
-    "url": "https://github.com/morgunovtech/social-tracker-bot",
-    "what": "A free, open-source Telegram bot for people who want to run their social media without getting stuck in it: it tracks your audience on Telegram, YouTube, Instagram, LinkedIn and GitHub, spots signs of a hijack and your email in data breaches, checks comments and suspicious links, and shows how people and AI find you. Quiet while all is well.",
-    "for": "Creators and professionals who want a public presence without living in the feed"
-  },
-  {
-    "name": "inReach → Telegram",
-    "repo": "inreach-telegram",
-    "url": "https://github.com/morgunovtech/inreach-telegram",
-    "what": "Messages and positions from a Garmin inReach in a private Telegram group, without the Messenger app or a phone: a Cloudflare Worker adds a live location while tracking, a pinned cost estimate and a silence watch for the trip. Not an SOS replacement.",
-    "for": "Hikers and travellers with an inReach whose family follows them in Telegram"
-  },
-  {
-    "name": "morgunov.tech",
-    "repo": "about-me-page",
-    "url": "https://s.morgunov.tech/en/",
-    "what": "My site: zero-build pages, an edge CMS on Cloudflare Pages, KV and R2, and the design system the other projects share.",
-    "for": "People who want to know who I am or work with me"
   }
 ]
