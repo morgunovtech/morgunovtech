@@ -1,6 +1,6 @@
 # Semyon Morgunov
 
-I build small, useful tools around privacy, monitoring and security. Most of the projects below are live and maintained; the table says which are open source and when each was last updated.
+I build small, useful tools that show you what needs your attention and stay quiet otherwise: a website that went down, a message left unanswered, a photo that says too much. The projects below are open source under the MIT licence unless a row says otherwise.
 
 [Claude Code](https://claude.com/claude-code) writes the code; the product decisions are mine.
 
@@ -9,14 +9,14 @@ I build small, useful tools around privacy, monitoring and security. Most of the
 ## Projects
 
 <!-- projects:start -->
-| Project | What it does | For whom | Code | Updated |
-|---|---|---|---|---|
-| **[TofsDevOps](https://github.com/morgunovtech/Tofs_DevOps_bot)** | Website monitoring for people who have never heard of DNS or a 502. If your site goes down, its certificate is about to expire or search engines and AI assistants stop seeing it, the bot tells you first and explains in plain words what to do. It fixes what it can and stays quiet while all is well. | Owners of small sites and pet projects without a DevOps person | [Open source](https://github.com/morgunovtech/Tofs_DevOps_bot) · MIT | 2026‑12‑22 |
-| **[SocialTracker](https://github.com/morgunovtech/social-tracker-bot)** | A free, open-source Telegram bot for people who want to run their social media without getting stuck in it: it tracks your audience on Telegram, YouTube, Instagram, LinkedIn and GitHub, spots signs of a hijack and your email in data breaches, checks comments and suspicious links, and shows how people and AI find you. Quiet while all is well. | Creators and professionals who want a public presence without living in the feed | [Open source](https://github.com/morgunovtech/social-tracker-bot) · MIT | 2026‑12‑22 |
-| **[tg-inbox](https://github.com/morgunovtech/tg-inbox)** | Zero Inbox in Telegram without losing anything important: Claude goes through your chats, shows who is waiting for your answer and which promises are overdue, drafts the replies and suggests what to archive, mute or leave. It runs on your computer with Claude Code, and nothing is sent or changed until you approve it. | Managers whose work runs in Telegram and who can't afford to miss a message | [Open source](https://github.com/morgunovtech/tg-inbox) · MIT | 2026‑12‑22 |
-| **[inReach → Telegram](https://github.com/morgunovtech/inreach-telegram)** | Messages and positions from a Garmin inReach in a private Telegram group, without the Messenger app or a phone: a Cloudflare Worker adds a live location while tracking, a pinned cost estimate and a silence watch for the trip. Not an SOS replacement. | Hikers and travellers with an inReach whose family follows them in Telegram | [Open source](https://github.com/morgunovtech/inreach-telegram) · MIT | 2026‑12‑20 |
-| **[Found You](https://foundyou.morgunov.tech/en/)** | A photo check before you post: what a picture gives away — the place, the time, your phone and the people in it. The app makes a clean copy, and the file never leaves your device. | Anyone who shares photos online | [Open source](https://github.com/morgunovtech/FoundYou) · MIT | 2026‑12‑20 |
-| **[Fingerprint](https://fprint.morgunov.tech/en/)** | A browser privacy check: what gets learned about you while a website opens — six steps from switching on your laptop to a loaded page, on your real data and in plain words, and what to do at each step. | Non-technical people who want to see who learns what about them online | [Open source](https://github.com/morgunovtech/Fingerprint) · MIT | 2026‑12‑20 |
+| Project | What it does | For whom | Updated |
+|---|---|---|---|
+| **[TofsDevOps](https://github.com/morgunovtech/Tofs_DevOps_bot)** | Watches your website, tells you in plain words what broke and what to do, and fixes what it can. | Owners of small sites without a DevOps person | 2026‑12‑22 |
+| **[SocialTracker](https://github.com/morgunovtech/social-tracker-bot)** | Tracks your audience, signs of a hijacked account and comments across your social media, in one Telegram bot. | Creators who don't want to live in the feed | 2026‑12‑22 |
+| **[tg-inbox](https://github.com/morgunovtech/tg-inbox)** | Zero Inbox in Telegram: Claude shows who is waiting for you and drafts the replies; nothing is sent until you approve it. | Managers whose work runs in Telegram | 2026‑12‑22 |
+| **[inReach → Telegram](https://github.com/morgunovtech/inreach-telegram)** | Garmin inReach messages and live location in a private Telegram group. Not an SOS replacement. | Hikers whose family follows them in Telegram | 2026‑12‑20 |
+| **[Found You](https://foundyou.morgunov.tech/en/)** · [code](https://github.com/morgunovtech/FoundYou) | Shows what a photo gives away and makes a clean copy; the file never leaves your device. | Anyone who shares photos online | 2026‑12‑20 |
+| **[Fingerprint](https://fprint.morgunov.tech/en/)** · [code](https://github.com/morgunovtech/Fingerprint) | Shows on your own data what gets learned about you while a website opens, and what to do about it. | Non-technical people curious about their privacy | 2026‑12‑20 |
 <!-- projects:end -->
 
 <sub>Updated is the day of the last commit on the project's main branch, read from the GitHub API every day.</sub>

@@ -45,8 +45,8 @@ def urlopen(*replies):
 REPO = {"isPrivate": False, "pushedAt": "2026-12-19T08:00:00Z", "licenseInfo": {"spdxId": "MIT"},
         "defaultBranchRef": {"target": {"committedDate": "2026-12-17T21:30:00Z"}}}
 PROJECTS = [
-    {"name": "Open", "repo": "open", "url": "https://example.org/", "what": "w", "for": "f"},
-    {"name": "Closed", "repo": "closed", "url": "", "what": "w", "for": "f"},
+    {"name": "Open", "repo": "open", "url": "https://example.org/", "short": "s", "what": "w", "for": "f"},
+    {"name": "Closed", "repo": "closed", "url": "", "short": "s", "what": "w", "for": "f"},
 ]
 
 
@@ -61,8 +61,18 @@ class ProjectsTable(unittest.TestCase):
                                      "errors": [{"type": "NOT_FOUND", "path": ["r1"], "message": "Could not resolve"}]}))
         self.assertEqual(info, {"open": REPO, "closed": None})
         table = readme.render(PROJECTS, info, {"Closed": "2026\u201112\u201107"})
-        self.assertIn("| **[Open](https://example.org/)** | w | f | [Open source](https://github.com/morgunovtech/open) · MIT | 2026\u201112\u201117 |", table)
-        self.assertIn("| **Closed** | w | f | Closed source | 2026\u201112\u201107 |", table)
+        self.assertIn("| **[Open](https://example.org/)** · [code](https://github.com/morgunovtech/open) | s | f | 2026\u201112\u201117 |", table)
+        self.assertIn("| **Closed** · closed source | s | f | 2026\u201112\u201107 |", table)
+
+    def test_a_row_that_links_to_its_repository_has_no_second_link(self):
+        row = dict(PROJECTS[0], url="https://github.com/morgunovtech/open")
+        self.assertIn("| **[Open](https://github.com/morgunovtech/open)** | s | f | 2026\u201112\u201117 |",
+                      readme.render([row], {"open": REPO}, {}))
+
+    def test_a_licence_other_than_mit_is_named_in_the_row(self):
+        for info, said in (({"spdxId": "GPL-3.0"}, " · GPL-3.0 | s |"), (None, " · no licence | s |")):
+            with self.subTest(licence=info):
+                self.assertIn(said, readme.render(PROJECTS[:1], {"open": dict(REPO, licenseInfo=info)}, {}))
 
     def test_an_answer_without_data_rebuilds_nothing(self):
         for body in ({"message": "API rate limit exceeded"}, {"data": None, "errors": [{"type": "RATE_LIMITED", "message": "slow down"}]},
@@ -104,10 +114,10 @@ class ProjectsTable(unittest.TestCase):
         projects = json.loads((ROOT / "projects.json").read_text())
         self.assertTrue(projects)
         for p in projects:
-            self.assertEqual(sorted(p), ["for", "name", "repo", "url", "what"], p.get("name"))
+            self.assertEqual(sorted(p), ["for", "name", "repo", "short", "url", "what"], p.get("name"))
             self.assertTrue(all(isinstance(v, str) for v in p.values()), p["name"])
-            self.assertTrue(p["name"] and p["repo"] and p["what"] and p["for"], p["name"])
-            self.assertNotIn("|", p["what"] + p["for"] + p["name"], p["name"])
+            self.assertTrue(p["name"] and p["repo"] and p["short"] and p["what"] and p["for"], p["name"])
+            self.assertNotIn("|", p["short"] + p["for"] + p["name"], p["name"])
 
 
 class Contributions(unittest.TestCase):
