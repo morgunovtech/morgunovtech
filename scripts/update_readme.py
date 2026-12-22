@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Rebuild the projects table in README.md from projects.json and the GitHub API.
 
-projects.json holds what a person writes (name, link, what it does, who it is
-for); GitHub supplies what changes (open or closed source, licence, the date of the
-last commit on the default branch). The table sits between
-<!-- projects:start --> and <!-- projects:end -->.
+projects.json holds what a person writes: name, link, `short` — the one phrase the
+table shows, `what` — the project's README lead word for word (not shown here;
+claude-kit's docs-sync compares the two), `for` — who it is for. GitHub supplies what
+changes: whether the source is open and the date of the last commit on the default
+branch. The table sits between <!-- projects:start --> and <!-- projects:end -->.
 
 Token: GITHUB_TOKEN (or PROFILE_TOKEN) from the environment. A token that cannot
 see a private repo leaves that row's last date as it was, so a scheduled run
@@ -12,7 +13,7 @@ with the default Actions token does not erase what a local run filled in.
 
 An answer that is not an answer — a rate limit, an outage, a body without
 `data` — stops the run and leaves README.md as it was: otherwise every row
-would turn into «Closed source» and be committed.
+would turn into «closed source» and be committed.
 """
 
 import http.client
@@ -59,7 +60,7 @@ def graphql(query: str, token: str, pause: float = 5) -> dict:
 def fetch(repos: list[str], token: str) -> dict[str, dict | None]:
     parts = [
         f'r{i}: repository(owner: "{OWNER}", name: "{name}") '
-        "{ isPrivate pushedAt licenseInfo { spdxId } "
+        "{ isPrivate pushedAt "
         "defaultBranchRef { target { ... on Commit { committedDate } } } }"
         for i, name in enumerate(repos)
     ]
@@ -102,20 +103,20 @@ def previous_dates(readme: str) -> dict[str, str]:
 
 def render(projects: list[dict], info: dict, old: dict[str, str]) -> str:
     rows = [
-        "| Project | What it does | For whom | Code | Updated |",
-        "|---|---|---|---|---|",
+        "| Project | What it does | For whom | Updated |",
+        "|---|---|---|---|",
     ]
     for p in projects:
         repo = info.get(p["repo"])
-        name = f"[{p['name']}]({p['url']})" if p["url"] else p["name"]
-        if repo and not repo["isPrivate"]:
-            lic = (repo.get("licenseInfo") or {}).get("spdxId") or "no licence"
-            code = f"[Open source]({'https://github.com/' + OWNER + '/' + p['repo']}) · {lic}"
-        else:
-            code = "Closed source"
+        name = f"**[{p['name']}]({p['url']})**" if p["url"] else f"**{p['name']}**"
+        source = f"https://github.com/{OWNER}/{p['repo']}"
+        if not repo or repo["isPrivate"]:
+            name += " · closed source"
+        elif p["url"] != source:
+            name += f" · [code]({source})"
         # Non-breaking hyphens keep the date on one line in a narrow column.
         updated = last_change(repo).replace("-", "\u2011") if repo else old.get(p["name"], "—")
-        rows.append(f"| **{name}** | {p['what']} | {p['for']} | {code} | {updated} |")
+        rows.append(f"| {name} | {p['short']} | {p['for']} | {updated} |")
     return "\n".join(rows)
 
 
