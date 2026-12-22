@@ -4,7 +4,7 @@
 projects.json holds what a person writes: name, link, `short` — the one phrase the
 table shows, `what` — the project's README lead word for word (not shown here;
 claude-kit's docs-sync compares the two), `for` — who it is for. GitHub supplies what
-changes: whether the source is open and the date of the last commit on the default
+changes: whether the source is open, a licence other than MIT and the date of the last commit on the default
 branch. The table sits between <!-- projects:start --> and <!-- projects:end -->.
 
 Token: GITHUB_TOKEN (or PROFILE_TOKEN) from the environment. A token that cannot
@@ -60,7 +60,7 @@ def graphql(query: str, token: str, pause: float = 5) -> dict:
 def fetch(repos: list[str], token: str) -> dict[str, dict | None]:
     parts = [
         f'r{i}: repository(owner: "{OWNER}", name: "{name}") '
-        "{ isPrivate pushedAt "
+        "{ isPrivate pushedAt licenseInfo { spdxId } "
         "defaultBranchRef { target { ... on Commit { committedDate } } } }"
         for i, name in enumerate(repos)
     ]
@@ -112,8 +112,13 @@ def render(projects: list[dict], info: dict, old: dict[str, str]) -> str:
         source = f"https://github.com/{OWNER}/{p['repo']}"
         if not repo or repo["isPrivate"]:
             name += " · closed source"
-        elif p["url"] != source:
-            name += f" · [code]({source})"
+        else:
+            if p["url"] != source:
+                name += f" · [code]({source})"
+            # The README says «MIT unless a row says otherwise»: this is the row saying so.
+            licence = (repo.get("licenseInfo") or {}).get("spdxId") or "no licence"
+            if licence != "MIT":
+                name += f" · {licence}"
         # Non-breaking hyphens keep the date on one line in a narrow column.
         updated = last_change(repo).replace("-", "\u2011") if repo else old.get(p["name"], "—")
         rows.append(f"| {name} | {p['short']} | {p['for']} | {updated} |")

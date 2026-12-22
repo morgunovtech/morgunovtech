@@ -1,6 +1,6 @@
 # Semyon Morgunov
 
-I build small, useful tools that show you what needs your attention and stay quiet otherwise: a website that went down, a message left unanswered, a photo that says too much. Everything in the table below is open source under the MIT licence.
+I build small, useful tools that show you what needs your attention and stay quiet otherwise: a website that went down, a message left unanswered, a photo that says too much. The projects below are open source under the MIT licence unless a row says otherwise.
 
 [Claude Code](https://claude.com/claude-code) writes the code; the product decisions are mine.
 

@@ -42,7 +42,7 @@ def urlopen(*replies):
     return fake
 
 
-REPO = {"isPrivate": False, "pushedAt": "2026-12-19T08:00:00Z",
+REPO = {"isPrivate": False, "pushedAt": "2026-12-19T08:00:00Z", "licenseInfo": {"spdxId": "MIT"},
         "defaultBranchRef": {"target": {"committedDate": "2026-12-17T21:30:00Z"}}}
 PROJECTS = [
     {"name": "Open", "repo": "open", "url": "https://example.org/", "short": "s", "what": "w", "for": "f"},
@@ -68,6 +68,11 @@ class ProjectsTable(unittest.TestCase):
         row = dict(PROJECTS[0], url="https://github.com/morgunovtech/open")
         self.assertIn("| **[Open](https://github.com/morgunovtech/open)** | s | f | 2026\u201112\u201117 |",
                       readme.render([row], {"open": REPO}, {}))
+
+    def test_a_licence_other_than_mit_is_named_in_the_row(self):
+        for info, said in (({"spdxId": "GPL-3.0"}, " · GPL-3.0 | s |"), (None, " · no licence | s |")):
+            with self.subTest(licence=info):
+                self.assertIn(said, readme.render(PROJECTS[:1], {"open": dict(REPO, licenseInfo=info)}, {}))
 
     def test_an_answer_without_data_rebuilds_nothing(self):
         for body in ({"message": "API rate limit exceeded"}, {"data": None, "errors": [{"type": "RATE_LIMITED", "message": "slow down"}]},
