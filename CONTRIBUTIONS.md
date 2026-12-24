@@ -75,7 +75,7 @@ Reports with steps to reproduce, and root causes added to existing reports.
 | 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.3k | [Feature request] Ship util-linux `runuser` and a full `setpriv` (root scripts cannot drop privileges the usual way) | Open | [#675](https://github.com/IceWhaleTech/ZimaOS/issues/675) |
 | 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.3k | Root's interactive shell aliases `stat` to an uptime/memory printout, breaking commands that use stat(1) | Open | [#674](https://github.com/IceWhaleTech/ZimaOS/issues/674) |
 | 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.3k | Docker has no log rotation and no live-restore by default: container logs grow without limit on the eMMC | Open | [#673](https://github.com/IceWhaleTech/ZimaOS/issues/673) |
-| 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.3k | Time Machine shares keep every thinned band in .recycle (Samba recycle bin) and fill the disk | Open | [#672](https://github.com/IceWhaleTech/ZimaOS/issues/672) |
+| 2026‑12‑06 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.3k | Time Machine shares keep every thinned band in .recycle (Samba recycle bin) and fill the disk | Closed as completed, 2026‑12‑24 | [#672](https://github.com/IceWhaleTech/ZimaOS/issues/672) |
 
 ## Guides
 
