@@ -51,6 +51,11 @@
       "url": "https://atlas.ripe.net/probes/1019488/",
       "kind": "infra",
       "what": "A RIPE Atlas software probe on a home server: it runs the ping, traceroute, DNS and TLS measurements RIPE NCC assigns, and the results are open data for anyone studying the internet"
+    },
+    {
+      "url": "https://github.com/networkupstools/nut/issues/3232#issuecomment-8064697190",
+      "kind": "bug",
+      "what": "A second UPS model where the nutdrv_qx driver reports a shutdown command as failed although the machine then came back by itself: the log and timing from a real power cut"
     }
   ],
   "skip": []
