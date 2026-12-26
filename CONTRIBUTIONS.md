@@ -2,7 +2,7 @@
 
 A log of work done for other people's open projects: code and data sent upstream, documentation, bug reports, guides and public infrastructure. It is a record, not a portfolio: a row is here because a link in it lets anyone check it, and its status says how the project took it.
 
-**48** contributions to **29** projects since 2026‑12‑06 · **12** accepted upstream (merged, or a published advisory).
+**49** contributions to **29** projects since 2026‑12‑06 · **12** accepted upstream (merged, or a published advisory).
 
 How this list is kept:
 
@@ -62,6 +62,7 @@ Reports with steps to reproduce, and root causes added to existing reports.
 
 | Date | Project | What | Status | Proof |
 |---|---|---|---|---|
+| 2026‑12‑26 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) ★3.3k | [Bug][1.8.1] Share via link: "share origin denied" when the web UI is opened over HTTPS | Open | [#697](https://github.com/IceWhaleTech/ZimaOS/issues/697) |
 | 2026‑12‑25 | [networkupstools/nut](https://github.com/networkupstools/nut) ★4.6k | A second UPS model where the nutdrv_qx driver reports a shutdown command as failed although the machine then came back by itself: the log and timing from a real power cut | Issue: open | [comment](https://github.com/networkupstools/nut/issues/3232#issuecomment-8064697190) on #3232 |
 | 2026‑12‑25 | [networkupstools/nut](https://github.com/networkupstools/nut) ★4.6k | upscmd -w and upsrw -w exit 0 when the tracked result is ERR FAILED | Open | [#3970](https://github.com/networkupstools/nut/issues/3970) |
 | 2026‑12‑13 | [AveyCole/Supermodel](https://github.com/AveyCole/Supermodel) ★27 | Offer to help with CPU headroom and voice cuts on 3.08 | Open | [#133](https://github.com/AveyCole/Supermodel/issues/133) |
