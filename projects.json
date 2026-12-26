@@ -4,7 +4,7 @@
     "repo": "Tofs_DevOps_bot",
     "url": "https://github.com/morgunovtech/Tofs_DevOps_bot",
     "short": "Watches your website, tells you in plain words what broke and what to do, and fixes what it can.",
-    "what": "Website monitoring for people who have never heard of DNS or a 502. If your site goes down, its certificate is about to expire or search engines and AI assistants stop seeing it, the bot tells you first and explains in plain words what to do. It fixes what it can and stays quiet while all is well.",
+    "what": "Website monitoring for people who have never heard of DNS or a 502. If your site goes down, its certificate is about to expire or search engines and AI assistants stop seeing it, the bot writes to you and explains in plain words what to do. It fixes what it can and stays quiet while all is well.",
     "for": "Owners of small sites without a DevOps person"
   },
   {
@@ -12,7 +12,7 @@
     "repo": "social-tracker-bot",
     "url": "https://github.com/morgunovtech/social-tracker-bot",
     "short": "Tracks your audience, signs of a hijacked account and comments across your social media, in one Telegram bot.",
-    "what": "A free, open-source Telegram bot for people who want to run their social media without getting stuck in it: it tracks your audience on Telegram, YouTube, Instagram, LinkedIn and GitHub, spots signs of a hijack and your email in data breaches, checks comments and suspicious links, and shows how people and AI find you. Quiet while all is well.",
+    "what": "Keep track of your audience, account security and comments in one Telegram bot, without opening every social network every day. It follows Telegram, YouTube, Instagram, LinkedIn and GitHub, points out signs of a hijack and your email in known breaches, checks comments and suspicious links, and stays quiet while all is well. Free and open source.",
     "for": "Creators who don't want to live in the feed"
   },
   {
@@ -20,7 +20,7 @@
     "repo": "tg-inbox",
     "url": "https://github.com/morgunovtech/tg-inbox",
     "short": "Zero Inbox in Telegram: Claude shows who is waiting for you and drafts the replies; nothing is sent until you approve it.",
-    "what": "Zero Inbox in Telegram without losing anything important: Claude goes through your chats, shows who is waiting for your answer and which promises are overdue, drafts the replies and suggests what to archive, mute or leave. It runs on your computer with Claude Code, and nothing is sent or changed until you approve it.",
+    "what": "Zero Inbox in Telegram: Claude goes through your chats, shows who is waiting for your answer and which promises look overdue, drafts the replies and suggests what to archive, mute or leave. It runs on your computer with Claude Code. Every message and change waits for your approval; the one exception, off by default, hides new stories on a schedule.",
     "for": "Managers whose work runs in Telegram"
   },
   {
@@ -28,15 +28,15 @@
     "repo": "inreach-telegram",
     "url": "https://github.com/morgunovtech/inreach-telegram",
     "short": "Garmin inReach messages and live location in a private Telegram group. Not an SOS replacement.",
-    "what": "Messages and positions from a Garmin inReach in a private Telegram group, without the Messenger app or a phone: a Cloudflare Worker adds a live location while tracking, a pinned cost estimate and a silence watch for the trip. Not an SOS replacement.",
+    "what": "Your family sees your Garmin inReach messages and position in a private Telegram group, without installing Garmin Messenger. A small Cloudflare Worker that you set up yourself passes the messages on, moves a live location while tracking is on, estimates the month's cost and raises an alarm when the device goes silent. Not an SOS replacement.",
     "for": "Hikers whose family follows them in Telegram"
   },
   {
     "name": "Found You",
     "repo": "FoundYou",
     "url": "https://foundyou.morgunov.tech/en/",
-    "short": "Shows what a photo gives away and makes a clean copy; the file never leaves your device.",
-    "what": "A photo check before you post: what a picture gives away — the place, the time, your phone and the people in it. The app makes a clean copy, and the file never leaves your device.",
+    "short": "Shows what a photo gives away and makes a clean copy; the photo is never uploaded.",
+    "what": "See what a photo gives away before you post it: the place, the time, your phone, the people and the text in the picture. Then make a clean copy. The photo is checked in your browser and is never uploaded.",
     "for": "Anyone who shares photos online"
   },
   {
@@ -44,7 +44,15 @@
     "repo": "Fingerprint",
     "url": "https://fprint.morgunov.tech/en/",
     "short": "Shows on your own data what gets learned about you while a website opens, and what to do about it.",
-    "what": "A browser privacy check: what gets learned about you while a website opens — six steps from switching on your laptop to a loaded page, on your real data and in plain words, and what to do at each step.",
+    "what": "See what a website can learn about you, in the browser you are using right now. Six steps, from switching on your laptop to a loaded page: what was measured, who learns it, and one thing you can do about it at each step.",
     "for": "Non-technical people curious about their privacy"
+  },
+  {
+    "name": "Review Kit",
+    "repo": "review-kit",
+    "url": "https://github.com/morgunovtech/review-kit",
+    "short": "Four instruction files with which an AI assistant checks your website or app and reports in plain language; no terminal needed.",
+    "what": "Four instruction files with which an AI assistant checks your website or mobile app: is it clear what it is, can a newcomer use it, do search engines and AI assistants see it, and how can people come across it. Attach one file to a chat, write one sentence, get a report in plain language.",
+    "for": "People who run a small product themselves"
   }
 ]

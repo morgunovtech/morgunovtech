@@ -1,6 +1,6 @@
 # Semyon Morgunov
 
-I build small, useful tools that show you what needs your attention and stay quiet otherwise: a website that went down, a message left unanswered, a photo that says too much. The projects below are open source under the MIT licence unless a row says otherwise.
+I build small tools for everyday problems: a website that goes down while you sleep, a Telegram message you forget to answer, a photo that reveals more than you intended. They are free and open source under the MIT licence unless a row says otherwise. Each project's page says what you need to run it, what may cost money and what it cannot do.
 
 [Claude Code](https://claude.com/claude-code) writes the code; the product decisions are mine.
 
@@ -23,7 +23,7 @@ I build small, useful tools that show you what needs your attention and stay qui
 
 ## How I build
 
-- **Silent when healthy.** My tools speak up only when something needs you, and every alert says what to do next.
+- **Silent when healthy.** The bots speak up when something needs you, and an alert says what to do next.
 - **Privacy by default.** Nothing leaves your device unless the feature can't work otherwise, and the README says exactly what does.
 - **Small stacks.** Python and Telegram for bots that run on their own; vanilla JS or TypeScript on Cloudflare for the web; SQLite at most.
 - **Shipped properly.** Every repository has CI, Dependabot and secret scanning, and every change goes through a pull request.
