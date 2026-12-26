@@ -13,10 +13,11 @@ I build small tools for everyday problems: a website that goes down while you sl
 |---|---|---|---|
 | **[TofsDevOps](https://github.com/morgunovtech/Tofs_DevOps_bot)** | Watches your website, tells you in plain words what broke and what to do, and fixes what it can. | Owners of small sites without a DevOps person | 2026‑12‑25 |
 | **[SocialTracker](https://github.com/morgunovtech/social-tracker-bot)** | Tracks your audience, signs of a hijacked account and comments across your social media, in one Telegram bot. | Creators who don't want to live in the feed | 2026‑12‑25 |
-| **[tg-inbox](https://github.com/morgunovtech/tg-inbox)** | Zero Inbox in Telegram: Claude shows who is waiting for you and drafts the replies; nothing is sent until you approve it. | Managers whose work runs in Telegram | 2026‑12‑24 |
-| **[inReach → Telegram](https://github.com/morgunovtech/inreach-telegram)** | Garmin inReach messages and live location in a private Telegram group. Not an SOS replacement. | Hikers whose family follows them in Telegram | 2026‑12‑22 |
-| **[Found You](https://foundyou.morgunov.tech/en/)** · [code](https://github.com/morgunovtech/FoundYou) | Shows what a photo gives away and makes a clean copy; the file never leaves your device. | Anyone who shares photos online | 2026‑12‑25 |
+| **[tg-inbox](https://github.com/morgunovtech/tg-inbox)** | Zero Inbox in Telegram: Claude shows who is waiting for you and drafts the replies; nothing is sent until you approve it. | Managers whose work runs in Telegram | 2026‑12‑26 |
+| **[inReach → Telegram](https://github.com/morgunovtech/inreach-telegram)** | Garmin inReach messages and live location in a private Telegram group. Not an SOS replacement. | Hikers whose family follows them in Telegram | 2026‑12‑25 |
+| **[Found You](https://foundyou.morgunov.tech/en/)** · [code](https://github.com/morgunovtech/FoundYou) | Shows what a photo gives away and makes a clean copy; the photo is never uploaded. | Anyone who shares photos online | 2026‑12‑25 |
 | **[Fingerprint](https://fprint.morgunov.tech/en/)** · [code](https://github.com/morgunovtech/Fingerprint) | Shows on your own data what gets learned about you while a website opens, and what to do about it. | Non-technical people curious about their privacy | 2026‑12‑25 |
+| **[Review Kit](https://github.com/morgunovtech/review-kit)** | Four instruction files with which an AI assistant checks your website or app and reports in plain language; no terminal needed. | People who run a small product themselves | 2026‑12‑25 |
 <!-- projects:end -->
 
 <sub>Updated is the day of the last commit on the project's main branch, read from the GitHub API every day.</sub>
