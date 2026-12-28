@@ -2,7 +2,7 @@
 
 A log of work done for other people's open projects: code and data sent upstream, documentation, bug reports, guides and public infrastructure. It is a record, not a portfolio: a row is here because a link in it lets anyone check it, and its status says how the project took it.
 
-**49** contributions to **29** projects since 2026‑12‑06 · **12** accepted upstream (merged, or a published advisory).
+**49** contributions to **29** projects since 2026‑12‑06 · **13** accepted upstream (merged, or a published advisory).
 
 How this list is kept:
 
@@ -24,7 +24,7 @@ Changes to other projects' code and device or holiday databases.
 | 2026‑12‑15 | [lissy93/awesome-privacy](https://github.com/lissy93/awesome-privacy) ★10.2k | Adds Fingerprint to Online Tools | Closed without merge | [PR #948](https://github.com/lissy93/awesome-privacy/pull/948) |
 | 2026‑12‑15 | [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) ★32.2k | Add FoundYou to Image Analysis | Closed without merge | [PR #1557](https://github.com/jivoi/awesome-osint/pull/1557) |
 | 2026‑12‑14 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) ★6.4k | Add TofsDevOps to Tools | Merged by [ebertti](https://github.com/ebertti), 2026‑12‑14 | [PR #574](https://github.com/ebertti/awesome-telegram/pull/574) · [commit 956f442](https://github.com/ebertti/awesome-telegram/commit/956f44261695d06f94339d35b642a379dd8d2830) |
-| 2026‑12‑14 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) ★6.4k | Add SocialTracker to Tools | Open, in review | [PR #573](https://github.com/ebertti/awesome-telegram/pull/573) |
+| 2026‑12‑14 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) ★6.4k | Add SocialTracker to Tools | Merged by [ebertti](https://github.com/ebertti), 2026‑12‑27 | [PR #573](https://github.com/ebertti/awesome-telegram/pull/573) · [commit 67a136a](https://github.com/ebertti/awesome-telegram/commit/67a136aa2c8a28b5554e9addfa78edb42a24dbff) |
 | 2026‑12‑14 | [ebertti/awesome-telegram](https://github.com/ebertti/awesome-telegram) ★6.4k | Add inReach → Telegram to Tools | Merged by [ebertti](https://github.com/ebertti), 2026‑12‑14 | [PR #572](https://github.com/ebertti/awesome-telegram/pull/572) · [commit e6ed584](https://github.com/ebertti/awesome-telegram/commit/e6ed584d659895e6b7afbfa90ecf4b3d5ee932d7) |
 | 2026‑12‑14 | [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) ★15.7k | Add FoundYou to Others | Closed without merge | [PR #378](https://github.com/zhuima/awesome-cloudflare/pull/378) |
 | 2026‑12‑14 | [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) ★15.7k | Add Fingerprint to Others | Closed without merge | [PR #377](https://github.com/zhuima/awesome-cloudflare/pull/377) |
