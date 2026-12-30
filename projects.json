@@ -48,6 +48,14 @@
     "for": "Non-technical people curious about their privacy"
   },
   {
+    "name": "TidyHome",
+    "repo": "tidyhome",
+    "url": "https://github.com/morgunovtech/tidyhome",
+    "short": "Adds disks, UPS, backup, network and “safe to restart” to the home screen of a ZimaOS server. Unofficial.",
+    "what": "The ZimaOS home screen you already know, showing what you actually need to know about a NAS: disks, backup, power, network, and whether it is safe to restart.",
+    "for": "Owners of a home server on ZimaOS"
+  },
+  {
     "name": "Review Kit",
     "repo": "review-kit",
     "url": "https://github.com/morgunovtech/review-kit",
