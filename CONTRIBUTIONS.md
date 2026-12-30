@@ -2,7 +2,7 @@
 
 A log of work done for other people's open projects: code and data sent upstream, documentation, bug reports, guides and public infrastructure. It is a record, not a portfolio: a row is here because a link in it lets anyone check it, and its status says how the project took it.
 
-**49** contributions to **29** projects since 2026‑12‑06 · **13** accepted upstream (merged, or a published advisory).
+**51** contributions to **30** projects since 2026‑12‑06 · **14** accepted upstream (merged, or a published advisory).
 
 How this list is kept:
 
@@ -20,6 +20,8 @@ Changes to other projects' code and device or holiday databases.
 
 | Date | Project | What | Status | Proof |
 |---|---|---|---|---|
+| 2026‑12‑29 | [AwesomeDog/awesome-nas](https://github.com/AwesomeDog/awesome-nas) ★58 | Add TidyHome to Dashboards & Containers | Merged by [AwesomeDog](https://github.com/AwesomeDog), 2026‑12‑29 | [PR #38](https://github.com/AwesomeDog/awesome-nas/pull/38) · [commit c91ad02](https://github.com/AwesomeDog/awesome-nas/commit/c91ad02b7aa38cd3c409047a84be0f66c3d3b28e) |
+| 2026‑12‑29 | [IceWhaleTech/Mod-Store](https://github.com/IceWhaleTech/Mod-Store) ★9 | feat: add TidyHome (home screen add-on) to the module index | Open, in review | [PR #22](https://github.com/IceWhaleTech/Mod-Store/pull/22) |
 | 2026‑12‑23 | [awesome-selfhosted/awesome-selfhosted-data](https://github.com/awesome-selfhosted/awesome-selfhosted-data) ★1.3k | Add TofsDevOps | Open, in review | [PR #3483](https://github.com/awesome-selfhosted/awesome-selfhosted-data/pull/3483) |
 | 2026‑12‑15 | [lissy93/awesome-privacy](https://github.com/lissy93/awesome-privacy) ★10.2k | Adds Fingerprint to Online Tools | Closed without merge | [PR #948](https://github.com/lissy93/awesome-privacy/pull/948) |
 | 2026‑12‑15 | [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) ★32.2k | Add FoundYou to Image Analysis | Closed without merge | [PR #1557](https://github.com/jivoi/awesome-osint/pull/1557) |
