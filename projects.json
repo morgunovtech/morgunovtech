@@ -51,8 +51,8 @@
     "name": "TidyHome",
     "repo": "tidyhome",
     "url": "https://github.com/morgunovtech/tidyhome",
-    "short": "Looks after a ZimaOS server at night: updates apps with a way back, watches the disks, clears Docker leftovers; the home screen shows how it is. Unofficial.",
-    "what": "TidyHome looks after a ZimaOS server. At night it updates your apps, with a trial on a copy of their data and a way back, clears what Docker leaves behind, and tells you when a disk is not well. By day the home screen shows how the server is.",
+    "short": "A ZimaOS server that updates its own apps, with a way back, clears up after them, and tells you when a disk is not well. Unofficial.",
+    "what": "Your ZimaOS server updates its own apps, clears up after them, and tells you when a disk is not well. If an update does not work, the old version comes back with its data. One look at the home screen shows whether anything needs you.",
     "for": "Owners of a home server on ZimaOS"
   },
   {
