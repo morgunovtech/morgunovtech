@@ -17,7 +17,7 @@ I build small tools for everyday problems: a website that goes down while you sl
 | **[inReach → Telegram](https://github.com/morgunovtech/inreach-telegram)** | Garmin inReach messages and live location in a private Telegram group. Not an SOS replacement. | Hikers whose family follows them in Telegram | 2027‑01‑01 |
 | **[Found You](https://foundyou.morgunov.tech/en/)** · [code](https://github.com/morgunovtech/FoundYou) | Shows what a photo gives away and makes a clean copy; the photo is never uploaded. | Anyone who shares photos online | 2027‑01‑01 |
 | **[Fingerprint](https://fprint.morgunov.tech/en/)** · [code](https://github.com/morgunovtech/Fingerprint) | Shows on your own data what gets learned about you while a website opens, and what to do about it. | Non-technical people curious about their privacy | 2026‑12‑31 |
-| **[TidyHome](https://github.com/morgunovtech/tidyhome)** | Adds disks, UPS, backup, network and “safe to restart” to the ZimaOS home screen, and clears old Docker leftovers at night. Unofficial. | Owners of a home server on ZimaOS | 2027‑01‑01 |
+| **[TidyHome](https://github.com/morgunovtech/tidyhome)** | Looks after a ZimaOS server at night: updates apps with a way back, watches the disks, clears Docker leftovers; the home screen shows how it is. Unofficial. | Owners of a home server on ZimaOS | 2027‑01‑01 |
 | **[Review Kit](https://github.com/morgunovtech/review-kit)** | Four instruction files with which an AI assistant checks your website or app and reports in plain language; no terminal needed. | People who run a small product themselves | 2026‑12‑25 |
 <!-- projects:end -->
 
