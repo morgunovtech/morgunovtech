@@ -16,8 +16,8 @@ I build small tools for everyday problems: a website that goes down while you sl
 | **[tg-inbox](https://github.com/morgunovtech/tg-inbox)** | Zero Inbox in Telegram: Claude shows who is waiting for you and drafts the replies; nothing is sent until you approve it. | Managers whose work runs in Telegram | 2026‑12‑29 |
 | **[inReach → Telegram](https://github.com/morgunovtech/inreach-telegram)** | Garmin inReach messages and live location in a private Telegram group. Not an SOS replacement. | Hikers whose family follows them in Telegram | 2027‑01‑01 |
 | **[Found You](https://foundyou.morgunov.tech/en/)** · [code](https://github.com/morgunovtech/FoundYou) | Shows what a photo gives away and makes a clean copy; the photo is never uploaded. | Anyone who shares photos online | 2027‑01‑01 |
-| **[Fingerprint](https://fprint.morgunov.tech/en/)** · [code](https://github.com/morgunovtech/Fingerprint) | Shows on your own data what gets learned about you while a website opens, and what to do about it. | Non-technical people curious about their privacy | 2026‑12‑31 |
-| **[TidyHome](https://github.com/morgunovtech/tidyhome)** | Looks after a ZimaOS server at night: updates apps with a way back, watches the disks, clears Docker leftovers; the home screen shows how it is. Unofficial. | Owners of a home server on ZimaOS | 2027‑01‑01 |
+| **[Fingerprint](https://fprint.morgunov.tech/en/)** · [code](https://github.com/morgunovtech/Fingerprint) | Shows on your own data what gets learned about you while a website opens, and what to do about it. | Non-technical people curious about their privacy | 2027‑01‑01 |
+| **[TidyHome](https://github.com/morgunovtech/tidyhome)** | A ZimaOS server that updates its own apps, with a way back, clears up after them, and tells you when a disk is not well. Unofficial. | Owners of a home server on ZimaOS | 2027‑01‑01 |
 | **[Review Kit](https://github.com/morgunovtech/review-kit)** | Four instruction files with which an AI assistant checks your website or app and reports in plain language; no terminal needed. | People who run a small product themselves | 2026‑12‑25 |
 <!-- projects:end -->
 
