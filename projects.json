@@ -51,8 +51,8 @@
     "name": "TidyHome",
     "repo": "tidyhome",
     "url": "https://github.com/morgunovtech/tidyhome",
-    "short": "Adds disks, UPS, backup, network and “safe to restart” to the ZimaOS home screen, and clears old Docker leftovers at night. Unofficial.",
-    "what": "The ZimaOS home screen you already know, showing what you actually need to know about a NAS: disks, backup, power, network, and whether anything speaks against a restart.",
+    "short": "Looks after a ZimaOS server at night: updates apps with a way back, watches the disks, clears Docker leftovers; the home screen shows how it is. Unofficial.",
+    "what": "TidyHome looks after a ZimaOS server. At night it updates your apps, with a trial on a copy of their data and a way back, clears what Docker leaves behind, and tells you when a disk is not well. By day the home screen shows how the server is.",
     "for": "Owners of a home server on ZimaOS"
   },
   {
